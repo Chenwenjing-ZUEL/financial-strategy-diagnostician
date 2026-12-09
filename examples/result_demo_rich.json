@@ -1,0 +1,1734 @@
+{
+  "schema": "fsm-report-data/4.3",
+  "status": "synthetic",
+  "meta": {
+    "company": "华衡智造（虚构演示）",
+    "code": "N/A",
+    "industry": "工业设备制造",
+    "industry_classification": null,
+    "fiscal_year": 2025,
+    "currency": "CNY",
+    "amount_unit": "亿元",
+    "scope": "合并报表",
+    "generated_at": "2026-12-07T10:20:04",
+    "data_grade": "A",
+    "grade_reasons": [
+      "两轴核心数据齐全，WACC 参数可追溯（WACC 仍为估算）"
+    ],
+    "warnings": [],
+    "critical_band_pp": 0.5
+  },
+  "target": {
+    "name": "华衡智造（虚构演示）",
+    "history": [
+      {
+        "year": 2023,
+        "raw": {
+          "revenue": {
+            "value": 46,
+            "status": "reported",
+            "source": null,
+            "note": null
+          },
+          "revenue_prev": {
+            "value": 44,
+            "status": "reported",
+            "source": null,
+            "note": null
+          },
+          "operating_profit": {
+            "value": 4.2,
+            "status": "reported",
+            "source": null,
+            "note": null
+          },
+          "interest_expensed": {
+            "value": 0.45,
+            "status": "reported",
+            "source": null,
+            "note": null
+          },
+          "interest_capitalized": {
+            "value": 0,
+            "status": "reported",
+            "source": null,
+            "note": null
+          },
+          "nonop_net_income": {
+            "value": 0,
+            "status": "reported",
+            "source": null,
+            "note": null
+          },
+          "tax_op": {
+            "value": 0.15,
+            "status": "reported",
+            "source": null,
+            "note": null
+          },
+          "tax_shield": {
+            "value": 0.15,
+            "status": "reported",
+            "source": null,
+            "note": null
+          },
+          "equity_total_0": {
+            "value": 21,
+            "status": "reported",
+            "source": null,
+            "note": null
+          },
+          "equity_total_1": {
+            "value": 23,
+            "status": "reported",
+            "source": null,
+            "note": null
+          },
+          "debt_0": {
+            "value": 9,
+            "status": "reported",
+            "source": null,
+            "note": null
+          },
+          "debt_1": {
+            "value": 9,
+            "status": "reported",
+            "source": null,
+            "note": null
+          },
+          "nonop_assets_0": {
+            "value": 1,
+            "status": "reported",
+            "source": null,
+            "note": null
+          },
+          "nonop_assets_1": {
+            "value": 1,
+            "status": "reported",
+            "source": null,
+            "note": null
+          },
+          "equity_parent_0": {
+            "value": 21,
+            "status": "reported",
+            "source": null,
+            "note": null
+          },
+          "net_profit_parent": {
+            "value": 3.57,
+            "status": "reported",
+            "source": null,
+            "note": null
+          },
+          "dividends_fy": {
+            "value": 1.57,
+            "status": "reported",
+            "source": null,
+            "note": null
+          },
+          "market_equity": {
+            "value": 72,
+            "status": "reported",
+            "source": null,
+            "note": null
+          },
+          "beta": {
+            "value": 1.1,
+            "status": "reported",
+            "source": null,
+            "note": null
+          },
+          "rf": {
+            "value": 0.027,
+            "status": "reported",
+            "source": null,
+            "note": null
+          },
+          "erp": {
+            "value": 0.055,
+            "status": "reported",
+            "source": null,
+            "note": null
+          },
+          "assets_0": {
+            "value": 41,
+            "status": "reported",
+            "source": null,
+            "note": null
+          },
+          "assets_1": {
+            "value": 45,
+            "status": "reported",
+            "source": null,
+            "note": null
+          },
+          "liabilities_0": {
+            "value": 20,
+            "status": "reported",
+            "source": null,
+            "note": null
+          },
+          "liabilities_1": {
+            "value": 22,
+            "status": "reported",
+            "source": null,
+            "note": null
+          },
+          "cfo": {
+            "value": 4.5,
+            "status": "reported",
+            "source": null,
+            "note": null
+          },
+          "capex": {
+            "value": 3.2,
+            "status": "reported",
+            "source": null,
+            "note": null
+          },
+          "current_assets": {
+            "value": 20,
+            "status": "reported",
+            "source": null,
+            "note": null
+          },
+          "current_liabilities": {
+            "value": 12,
+            "status": "reported",
+            "source": null,
+            "note": null
+          },
+          "cash": {
+            "value": 5,
+            "status": "reported",
+            "source": null,
+            "note": null
+          },
+          "short_debt": {
+            "value": 4,
+            "status": "reported",
+            "source": null,
+            "note": null
+          }
+        },
+        "c": {
+          "ebit": 4.65,
+          "tax_op": 0.15,
+          "tax_op_method": "normal",
+          "nopat": 3.9525,
+          "ic0": 29,
+          "ic1": 31,
+          "ic_avg": 30.0,
+          "roic": 0.13175,
+          "re": 0.08750000000000001,
+          "rd": 0.05,
+          "wacc": 0.0825,
+          "wacc_e": 72,
+          "wacc_d": 9,
+          "wacc_t_shield": 0.15,
+          "wacc_method": "capm+historical_rd_proxy",
+          "y": 4.925,
+          "eva": 1.4775,
+          "g": 0.045454545454545414,
+          "rr": 0.5602240896358543,
+          "sgr": 0.09523809523809523,
+          "x": 4.978354978354982,
+          "margin": 0.08592391304347827,
+          "turn": 1.5333333333333334,
+          "nm": 0.0776086956521739,
+          "avg_assets": 43.0,
+          "at": 1.069767441860465,
+          "lev": 2.0476190476190474,
+          "fcf": 1.2999999999999998,
+          "dr": 0.4888888888888889,
+          "cr": 1.6666666666666667,
+          "cover": 10.333333333333334,
+          "cfo_np": 1.2605042016806722,
+          "cfo_np_base": "net_profit_parent",
+          "cash": 5,
+          "restricted_cash": null,
+          "short_debt": 4
+        },
+        "missing": [],
+        "estimates": [],
+        "notes": [],
+        "warnings": []
+      },
+      {
+        "year": 2024,
+        "raw": {
+          "revenue": {
+            "value": 50,
+            "status": "reported",
+            "source": null,
+            "note": null
+          },
+          "revenue_prev": {
+            "value": 46,
+            "status": "reported",
+            "source": null,
+            "note": null
+          },
+          "operating_profit": {
+            "value": 5.1,
+            "status": "reported",
+            "source": null,
+            "note": null
+          },
+          "interest_expensed": {
+            "value": 0.48,
+            "status": "reported",
+            "source": null,
+            "note": null
+          },
+          "interest_capitalized": {
+            "value": 0,
+            "status": "reported",
+            "source": null,
+            "note": null
+          },
+          "nonop_net_income": {
+            "value": 0,
+            "status": "reported",
+            "source": null,
+            "note": null
+          },
+          "tax_op": {
+            "value": 0.15,
+            "status": "reported",
+            "source": null,
+            "note": null
+          },
+          "tax_shield": {
+            "value": 0.15,
+            "status": "reported",
+            "source": null,
+            "note": null
+          },
+          "equity_total_0": {
+            "value": 23,
+            "status": "reported",
+            "source": null,
+            "note": null
+          },
+          "equity_total_1": {
+            "value": 26,
+            "status": "reported",
+            "source": null,
+            "note": null
+          },
+          "debt_0": {
+            "value": 9.0,
+            "status": "reported",
+            "source": null,
+            "note": null
+          },
+          "debt_1": {
+            "value": 10,
+            "status": "reported",
+            "source": null,
+            "note": null
+          },
+          "nonop_assets_0": {
+            "value": 1.0,
+            "status": "reported",
+            "source": null,
+            "note": null
+          },
+          "nonop_assets_1": {
+            "value": 3,
+            "status": "reported",
+            "source": null,
+            "note": null
+          },
+          "equity_parent_0": {
+            "value": 23,
+            "status": "reported",
+            "source": null,
+            "note": null
+          },
+          "net_profit_parent": {
+            "value": 4.335,
+            "status": "reported",
+            "source": null,
+            "note": null
+          },
+          "dividends_fy": {
+            "value": 1.335,
+            "status": "reported",
+            "source": null,
+            "note": null
+          },
+          "market_equity": {
+            "value": 82,
+            "status": "reported",
+            "source": null,
+            "note": null
+          },
+          "beta": {
+            "value": 1.12,
+            "status": "reported",
+            "source": null,
+            "note": null
+          },
+          "rf": {
+            "value": 0.026,
+            "status": "reported",
+            "source": null,
+            "note": null
+          },
+          "erp": {
+            "value": 0.055,
+            "status": "reported",
+            "source": null,
+            "note": null
+          },
+          "assets_0": {
+            "value": 45,
+            "status": "reported",
+            "source": null,
+            "note": null
+          },
+          "assets_1": {
+            "value": 51,
+            "status": "reported",
+            "source": null,
+            "note": null
+          },
+          "liabilities_0": {
+            "value": 22,
+            "status": "reported",
+            "source": null,
+            "note": null
+          },
+          "liabilities_1": {
+            "value": 25,
+            "status": "reported",
+            "source": null,
+            "note": null
+          },
+          "cfo": {
+            "value": 5.1,
+            "status": "reported",
+            "source": null,
+            "note": null
+          },
+          "capex": {
+            "value": 4.8,
+            "status": "reported",
+            "source": null,
+            "note": null
+          },
+          "current_assets": {
+            "value": 24,
+            "status": "reported",
+            "source": null,
+            "note": null
+          },
+          "current_liabilities": {
+            "value": 15,
+            "status": "reported",
+            "source": null,
+            "note": null
+          },
+          "cash": {
+            "value": 5,
+            "status": "reported",
+            "source": null,
+            "note": null
+          },
+          "short_debt": {
+            "value": 5,
+            "status": "reported",
+            "source": null,
+            "note": null
+          }
+        },
+        "c": {
+          "ebit": 5.58,
+          "tax_op": 0.15,
+          "tax_op_method": "normal",
+          "nopat": 4.743,
+          "ic0": 31.0,
+          "ic1": 33,
+          "ic_avg": 32.0,
+          "roic": 0.14821875,
+          "re": 0.08760000000000001,
+          "rd": 0.05052631578947368,
+          "wacc": 0.08274645308924486,
+          "wacc_e": 82,
+          "wacc_d": 10,
+          "wacc_t_shield": 0.15,
+          "wacc_method": "capm+historical_rd_proxy",
+          "y": 6.547229691075515,
+          "eva": 2.095113501144165,
+          "g": 0.08695652173913038,
+          "rr": 0.6920415224913495,
+          "sgr": 0.13043478260869565,
+          "x": 4.347826086956527,
+          "margin": 0.09486,
+          "turn": 1.5625,
+          "nm": 0.0867,
+          "avg_assets": 48.0,
+          "at": 1.0416666666666667,
+          "lev": 2.0869565217391304,
+          "fcf": 0.2999999999999998,
+          "dr": 0.49019607843137253,
+          "cr": 1.6,
+          "cover": 11.625,
+          "cfo_np": 1.176470588235294,
+          "cfo_np_base": "net_profit_parent",
+          "cash": 5,
+          "restricted_cash": null,
+          "short_debt": 5
+        },
+        "missing": [],
+        "estimates": [],
+        "notes": [],
+        "warnings": []
+      },
+      {
+        "year": 2025,
+        "raw": {
+          "revenue": {
+            "value": 65,
+            "status": "reported",
+            "source": null,
+            "note": null
+          },
+          "revenue_prev": {
+            "value": 50,
+            "status": "reported",
+            "source": null,
+            "note": null
+          },
+          "operating_profit": {
+            "value": 8,
+            "status": "reported",
+            "source": null,
+            "note": null
+          },
+          "interest_expensed": {
+            "value": 0.5,
+            "status": "reported",
+            "source": null,
+            "note": null
+          },
+          "interest_capitalized": {
+            "value": 0,
+            "status": "reported",
+            "source": null,
+            "note": null
+          },
+          "nonop_net_income": {
+            "value": 0,
+            "status": "reported",
+            "source": null,
+            "note": null
+          },
+          "tax_op": {
+            "value": 0.15,
+            "status": "reported",
+            "source": null,
+            "note": null
+          },
+          "tax_shield": {
+            "value": 0.15,
+            "status": "reported",
+            "source": null,
+            "note": null
+          },
+          "equity_total_0": {
+            "value": 26,
+            "status": "reported",
+            "source": null,
+            "note": null
+          },
+          "equity_total_1": {
+            "value": 30,
+            "status": "reported",
+            "source": null,
+            "note": null
+          },
+          "debt_0": {
+            "value": 10,
+            "status": "reported",
+            "source": null,
+            "note": null
+          },
+          "debt_1": {
+            "value": 10,
+            "status": "reported",
+            "source": null,
+            "note": null
+          },
+          "nonop_assets_0": {
+            "value": 3,
+            "status": "reported",
+            "source": null,
+            "note": null
+          },
+          "nonop_assets_1": {
+            "value": 5,
+            "status": "reported",
+            "source": null,
+            "note": null
+          },
+          "equity_parent_0": {
+            "value": 26,
+            "status": "reported",
+            "source": null,
+            "note": null
+          },
+          "net_profit_parent": {
+            "value": 6.8,
+            "status": "reported",
+            "source": null,
+            "note": null
+          },
+          "dividends_fy": {
+            "value": 2.8,
+            "status": "reported",
+            "source": null,
+            "note": null
+          },
+          "market_equity": {
+            "value": 100,
+            "status": "reported",
+            "source": null,
+            "note": null
+          },
+          "beta": {
+            "value": 1.1,
+            "status": "reported",
+            "source": null,
+            "note": null
+          },
+          "rf": {
+            "value": 0.025,
+            "status": "reported",
+            "source": null,
+            "note": null
+          },
+          "erp": {
+            "value": 0.055,
+            "status": "reported",
+            "source": null,
+            "note": null
+          },
+          "assets_0": {
+            "value": 51.0,
+            "status": "reported",
+            "source": null,
+            "note": null
+          },
+          "assets_1": {
+            "value": 60,
+            "status": "reported",
+            "source": null,
+            "note": null
+          },
+          "liabilities_0": {
+            "value": 25.0,
+            "status": "reported",
+            "source": null,
+            "note": null
+          },
+          "liabilities_1": {
+            "value": 30,
+            "status": "reported",
+            "source": null,
+            "note": null
+          },
+          "cfo": {
+            "value": 5.4,
+            "status": "reported",
+            "source": null,
+            "note": null
+          },
+          "capex": {
+            "value": 7.1,
+            "status": "reported",
+            "source": null,
+            "note": null
+          },
+          "current_assets": {
+            "value": 27,
+            "status": "reported",
+            "source": null,
+            "note": null
+          },
+          "current_liabilities": {
+            "value": 20,
+            "status": "reported",
+            "source": null,
+            "note": null
+          },
+          "cash": {
+            "value": 5,
+            "status": "reported",
+            "source": null,
+            "note": null
+          },
+          "short_debt": {
+            "value": 6,
+            "status": "reported",
+            "source": null,
+            "note": null
+          }
+        },
+        "c": {
+          "ebit": 8.5,
+          "tax_op": 0.15,
+          "tax_op_method": "normal",
+          "nopat": 7.225,
+          "ic0": 33,
+          "ic1": 35,
+          "ic_avg": 34.0,
+          "roic": 0.2125,
+          "re": 0.0855,
+          "rd": 0.05,
+          "wacc": 0.08159090909090909,
+          "wacc_e": 100,
+          "wacc_d": 10,
+          "wacc_t_shield": 0.15,
+          "wacc_method": "capm+historical_rd_proxy",
+          "y": 13.090909090909092,
+          "eva": 4.450909090909091,
+          "g": 0.30000000000000004,
+          "rr": 0.5882352941176471,
+          "sgr": 0.15384615384615385,
+          "x": -14.615384615384619,
+          "margin": 0.11115384615384614,
+          "turn": 1.911764705882353,
+          "nm": 0.10461538461538461,
+          "avg_assets": 55.5,
+          "at": 1.1711711711711712,
+          "lev": 2.1346153846153846,
+          "fcf": -1.6999999999999993,
+          "dr": 0.5,
+          "cr": 1.35,
+          "cover": 17.0,
+          "cfo_np": 0.7941176470588236,
+          "cfo_np_base": "net_profit_parent",
+          "cash": 5,
+          "restricted_cash": null,
+          "short_debt": 6
+        },
+        "missing": [],
+        "estimates": [],
+        "notes": [],
+        "warnings": []
+      }
+    ]
+  },
+  "peers": [
+    {
+      "year": 2025,
+      "raw": {
+        "revenue": {
+          "value": 59,
+          "status": "reported",
+          "source": null,
+          "note": null
+        },
+        "revenue_prev": {
+          "value": 55,
+          "status": "reported",
+          "source": null,
+          "note": null
+        },
+        "operating_profit": {
+          "value": 7.5,
+          "status": "reported",
+          "source": null,
+          "note": null
+        },
+        "interest_expensed": {
+          "value": 0.42,
+          "status": "reported",
+          "source": null,
+          "note": null
+        },
+        "interest_capitalized": {
+          "value": 0,
+          "status": "reported",
+          "source": null,
+          "note": null
+        },
+        "nonop_net_income": {
+          "value": 0,
+          "status": "reported",
+          "source": null,
+          "note": null
+        },
+        "tax_op": {
+          "value": 0.2,
+          "status": "reported",
+          "source": null,
+          "note": null
+        },
+        "tax_shield": {
+          "value": 0.2,
+          "status": "reported",
+          "source": null,
+          "note": null
+        },
+        "equity_total_0": {
+          "value": 31,
+          "status": "reported",
+          "source": null,
+          "note": null
+        },
+        "equity_total_1": {
+          "value": 35,
+          "status": "reported",
+          "source": null,
+          "note": null
+        },
+        "debt_0": {
+          "value": 10.0,
+          "status": "reported",
+          "source": null,
+          "note": null
+        },
+        "debt_1": {
+          "value": 11,
+          "status": "reported",
+          "source": null,
+          "note": null
+        },
+        "nonop_assets_0": {
+          "value": 2.0,
+          "status": "reported",
+          "source": null,
+          "note": null
+        },
+        "nonop_assets_1": {
+          "value": 4,
+          "status": "reported",
+          "source": null,
+          "note": null
+        },
+        "equity_parent_0": {
+          "value": 31,
+          "status": "reported",
+          "source": null,
+          "note": null
+        },
+        "net_profit_parent": {
+          "value": 6,
+          "status": "reported",
+          "source": null,
+          "note": null
+        },
+        "dividends_fy": {
+          "value": 1.7,
+          "status": "reported",
+          "source": null,
+          "note": null
+        },
+        "market_equity": {
+          "value": 96,
+          "status": "reported",
+          "source": null,
+          "note": null
+        },
+        "beta": {
+          "value": 1,
+          "status": "reported",
+          "source": null,
+          "note": null
+        },
+        "rf": {
+          "value": 0.025,
+          "status": "reported",
+          "source": null,
+          "note": null
+        },
+        "erp": {
+          "value": 0.055,
+          "status": "reported",
+          "source": null,
+          "note": null
+        },
+        "assets_0": {
+          "value": 58,
+          "status": "reported",
+          "source": null,
+          "note": null
+        },
+        "assets_1": {
+          "value": 64,
+          "status": "reported",
+          "source": null,
+          "note": null
+        },
+        "liabilities_0": {
+          "value": 27,
+          "status": "reported",
+          "source": null,
+          "note": null
+        },
+        "liabilities_1": {
+          "value": 29,
+          "status": "reported",
+          "source": null,
+          "note": null
+        },
+        "cfo": {
+          "value": 8,
+          "status": "reported",
+          "source": null,
+          "note": null
+        },
+        "capex": {
+          "value": 4.5,
+          "status": "reported",
+          "source": null,
+          "note": null
+        },
+        "current_assets": {
+          "value": 29,
+          "status": "reported",
+          "source": null,
+          "note": null
+        },
+        "current_liabilities": {
+          "value": 16,
+          "status": "reported",
+          "source": null,
+          "note": null
+        },
+        "cash": {
+          "value": 5,
+          "status": "reported",
+          "source": null,
+          "note": null
+        },
+        "short_debt": {
+          "value": 5,
+          "status": "reported",
+          "source": null,
+          "note": null
+        }
+      },
+      "c": {
+        "ebit": 7.92,
+        "tax_op": 0.2,
+        "tax_op_method": "normal",
+        "nopat": 6.336,
+        "ic0": 39.0,
+        "ic1": 42,
+        "ic_avg": 40.5,
+        "roic": 0.15644444444444444,
+        "re": 0.08,
+        "rd": 0.04,
+        "wacc": 0.07506542056074766,
+        "wacc_e": 96,
+        "wacc_d": 11,
+        "wacc_t_shield": 0.2,
+        "wacc_method": "capm+historical_rd_proxy",
+        "y": 8.137902388369678,
+        "eva": 3.29585046728972,
+        "g": 0.07272727272727275,
+        "rr": 0.7166666666666667,
+        "sgr": 0.13870967741935483,
+        "x": 6.598240469208208,
+        "margin": 0.10738983050847459,
+        "turn": 1.4567901234567902,
+        "nm": 0.1016949152542373,
+        "avg_assets": 61.0,
+        "at": 0.9672131147540983,
+        "lev": 1.967741935483871,
+        "fcf": 3.5,
+        "dr": 0.453125,
+        "cr": 1.8125,
+        "cover": 18.857142857142858,
+        "cfo_np": 1.3333333333333333,
+        "cfo_np_base": "net_profit_parent",
+        "cash": 5,
+        "restricted_cash": null,
+        "short_debt": 5
+      },
+      "missing": [],
+      "estimates": [],
+      "notes": [],
+      "warnings": [],
+      "name": "北辰装备"
+    },
+    {
+      "year": 2025,
+      "raw": {
+        "revenue": {
+          "value": 55,
+          "status": "reported",
+          "source": null,
+          "note": null
+        },
+        "revenue_prev": {
+          "value": 48,
+          "status": "reported",
+          "source": null,
+          "note": null
+        },
+        "operating_profit": {
+          "value": 2.4,
+          "status": "reported",
+          "source": null,
+          "note": null
+        },
+        "interest_expensed": {
+          "value": 0.8,
+          "status": "reported",
+          "source": null,
+          "note": null
+        },
+        "interest_capitalized": {
+          "value": 0,
+          "status": "reported",
+          "source": null,
+          "note": null
+        },
+        "nonop_net_income": {
+          "value": 0,
+          "status": "reported",
+          "source": null,
+          "note": null
+        },
+        "tax_op": {
+          "value": 0.25,
+          "status": "reported",
+          "source": null,
+          "note": null
+        },
+        "tax_shield": {
+          "value": 0.25,
+          "status": "reported",
+          "source": null,
+          "note": null
+        },
+        "equity_total_0": {
+          "value": 28,
+          "status": "reported",
+          "source": null,
+          "note": null
+        },
+        "equity_total_1": {
+          "value": 29,
+          "status": "reported",
+          "source": null,
+          "note": null
+        },
+        "debt_0": {
+          "value": 17,
+          "status": "reported",
+          "source": null,
+          "note": null
+        },
+        "debt_1": {
+          "value": 19,
+          "status": "reported",
+          "source": null,
+          "note": null
+        },
+        "nonop_assets_0": {
+          "value": 5,
+          "status": "reported",
+          "source": null,
+          "note": null
+        },
+        "nonop_assets_1": {
+          "value": 4,
+          "status": "reported",
+          "source": null,
+          "note": null
+        },
+        "equity_parent_0": {
+          "value": 28,
+          "status": "reported",
+          "source": null,
+          "note": null
+        },
+        "net_profit_parent": {
+          "value": 1.8,
+          "status": "reported",
+          "source": null,
+          "note": null
+        },
+        "dividends_fy": {
+          "value": 0.8,
+          "status": "reported",
+          "source": null,
+          "note": null
+        },
+        "market_equity": {
+          "value": 58,
+          "status": "reported",
+          "source": null,
+          "note": null
+        },
+        "beta": {
+          "value": 1.3,
+          "status": "reported",
+          "source": null,
+          "note": null
+        },
+        "rf": {
+          "value": 0.025,
+          "status": "reported",
+          "source": null,
+          "note": null
+        },
+        "erp": {
+          "value": 0.055,
+          "status": "reported",
+          "source": null,
+          "note": null
+        },
+        "assets_0": {
+          "value": 59,
+          "status": "reported",
+          "source": null,
+          "note": null
+        },
+        "assets_1": {
+          "value": 65,
+          "status": "reported",
+          "source": null,
+          "note": null
+        },
+        "liabilities_0": {
+          "value": 31,
+          "status": "reported",
+          "source": null,
+          "note": null
+        },
+        "liabilities_1": {
+          "value": 36,
+          "status": "reported",
+          "source": null,
+          "note": null
+        },
+        "cfo": {
+          "value": 2.6,
+          "status": "reported",
+          "source": null,
+          "note": null
+        },
+        "capex": {
+          "value": 5.4,
+          "status": "reported",
+          "source": null,
+          "note": null
+        },
+        "current_assets": {
+          "value": 22,
+          "status": "reported",
+          "source": null,
+          "note": null
+        },
+        "current_liabilities": {
+          "value": 20,
+          "status": "reported",
+          "source": null,
+          "note": null
+        },
+        "cash": {
+          "value": 4,
+          "status": "reported",
+          "source": null,
+          "note": null
+        },
+        "short_debt": {
+          "value": 12,
+          "status": "reported",
+          "source": null,
+          "note": null
+        }
+      },
+      "c": {
+        "ebit": 3.2,
+        "tax_op": 0.25,
+        "tax_op_method": "normal",
+        "nopat": 2.4000000000000004,
+        "ic0": 40,
+        "ic1": 44,
+        "ic_avg": 42.0,
+        "roic": 0.05714285714285715,
+        "re": 0.0965,
+        "rd": 0.044444444444444446,
+        "wacc": 0.08091341991341991,
+        "wacc_e": 58,
+        "wacc_d": 19,
+        "wacc_t_shield": 0.25,
+        "wacc_method": "capm+historical_rd_proxy",
+        "y": -2.377056277056276,
+        "eva": -0.9983636363636359,
+        "g": 0.14583333333333326,
+        "rr": 0.5555555555555556,
+        "sgr": 0.03571428571428571,
+        "x": -11.011904761904754,
+        "margin": 0.04363636363636364,
+        "turn": 1.3095238095238095,
+        "nm": 0.03272727272727273,
+        "avg_assets": 62.0,
+        "at": 0.8870967741935484,
+        "lev": 2.2142857142857144,
+        "fcf": -2.8000000000000003,
+        "dr": 0.5538461538461539,
+        "cr": 1.1,
+        "cover": 4.0,
+        "cfo_np": 1.4444444444444444,
+        "cfo_np_base": "net_profit_parent",
+        "cash": 4,
+        "restricted_cash": null,
+        "short_debt": 12
+      },
+      "missing": [],
+      "estimates": [],
+      "notes": [],
+      "warnings": [],
+      "name": "远川精工"
+    },
+    {
+      "year": 2025,
+      "raw": {
+        "revenue": {
+          "value": 43,
+          "status": "reported",
+          "source": null,
+          "note": null
+        },
+        "revenue_prev": {
+          "value": 42,
+          "status": "reported",
+          "source": null,
+          "note": null
+        },
+        "operating_profit": {
+          "value": 2.6,
+          "status": "reported",
+          "source": null,
+          "note": null
+        },
+        "interest_expensed": {
+          "value": 0.55,
+          "status": "reported",
+          "source": null,
+          "note": null
+        },
+        "interest_capitalized": {
+          "value": 0,
+          "status": "reported",
+          "source": null,
+          "note": null
+        },
+        "nonop_net_income": {
+          "value": 0,
+          "status": "reported",
+          "source": null,
+          "note": null
+        },
+        "tax_op": {
+          "value": 0.25,
+          "status": "reported",
+          "source": null,
+          "note": null
+        },
+        "tax_shield": {
+          "value": 0.25,
+          "status": "reported",
+          "source": null,
+          "note": null
+        },
+        "equity_total_0": {
+          "value": 29,
+          "status": "reported",
+          "source": null,
+          "note": null
+        },
+        "equity_total_1": {
+          "value": 30.7,
+          "status": "reported",
+          "source": null,
+          "note": null
+        },
+        "debt_0": {
+          "value": 10,
+          "status": "reported",
+          "source": null,
+          "note": null
+        },
+        "debt_1": {
+          "value": 10,
+          "status": "reported",
+          "source": null,
+          "note": null
+        },
+        "nonop_assets_0": {
+          "value": 4,
+          "status": "reported",
+          "source": null,
+          "note": null
+        },
+        "nonop_assets_1": {
+          "value": 4.700000000000003,
+          "status": "reported",
+          "source": null,
+          "note": null
+        },
+        "equity_parent_0": {
+          "value": 29,
+          "status": "reported",
+          "source": null,
+          "note": null
+        },
+        "net_profit_parent": {
+          "value": 1.95,
+          "status": "reported",
+          "source": null,
+          "note": null
+        },
+        "dividends_fy": {
+          "value": 0.25,
+          "status": "reported",
+          "source": null,
+          "note": null
+        },
+        "market_equity": {
+          "value": 60,
+          "status": "reported",
+          "source": null,
+          "note": null
+        },
+        "beta": {
+          "value": 1.15,
+          "status": "reported",
+          "source": null,
+          "note": null
+        },
+        "rf": {
+          "value": 0.025,
+          "status": "reported",
+          "source": null,
+          "note": null
+        },
+        "erp": {
+          "value": 0.055,
+          "status": "reported",
+          "source": null,
+          "note": null
+        },
+        "assets_0": {
+          "value": 48,
+          "status": "reported",
+          "source": null,
+          "note": null
+        },
+        "assets_1": {
+          "value": 50,
+          "status": "reported",
+          "source": null,
+          "note": null
+        },
+        "liabilities_0": {
+          "value": 19,
+          "status": "reported",
+          "source": null,
+          "note": null
+        },
+        "liabilities_1": {
+          "value": 19.3,
+          "status": "reported",
+          "source": null,
+          "note": null
+        },
+        "cfo": {
+          "value": 4.4,
+          "status": "reported",
+          "source": null,
+          "note": null
+        },
+        "capex": {
+          "value": 2,
+          "status": "reported",
+          "source": null,
+          "note": null
+        },
+        "current_assets": {
+          "value": 23,
+          "status": "reported",
+          "source": null,
+          "note": null
+        },
+        "current_liabilities": {
+          "value": 12,
+          "status": "reported",
+          "source": null,
+          "note": null
+        },
+        "cash": {
+          "value": 4.7,
+          "status": "reported",
+          "source": null,
+          "note": null
+        },
+        "short_debt": {
+          "value": 4,
+          "status": "reported",
+          "source": null,
+          "note": null
+        }
+      },
+      "c": {
+        "ebit": 3.1500000000000004,
+        "tax_op": 0.25,
+        "tax_op_method": "normal",
+        "nopat": 2.3625000000000003,
+        "ic0": 35,
+        "ic1": 36.0,
+        "ic_avg": 35.5,
+        "roic": 0.0665492957746479,
+        "re": 0.08825,
+        "rd": 0.05500000000000001,
+        "wacc": 0.08153571428571428,
+        "wacc_e": 60,
+        "wacc_d": 10,
+        "wacc_t_shield": 0.25,
+        "wacc_method": "capm+historical_rd_proxy",
+        "y": -1.4986418511066386,
+        "eva": -0.5320178571428569,
+        "g": 0.023809523809523725,
+        "rr": 0.8717948717948718,
+        "sgr": 0.05862068965517241,
+        "x": 3.4811165845648686,
+        "margin": 0.05494186046511629,
+        "turn": 1.2112676056338028,
+        "nm": 0.04534883720930232,
+        "avg_assets": 49.0,
+        "at": 0.8775510204081632,
+        "lev": 1.6896551724137931,
+        "fcf": 2.4000000000000004,
+        "dr": 0.386,
+        "cr": 1.9166666666666667,
+        "cover": 5.7272727272727275,
+        "cfo_np": 2.256410256410257,
+        "cfo_np_base": "net_profit_parent",
+        "cash": 4.7,
+        "restricted_cash": null,
+        "short_debt": 4
+      },
+      "missing": [],
+      "estimates": [],
+      "notes": [],
+      "warnings": [],
+      "name": "澄岳机械"
+    },
+    {
+      "year": 2025,
+      "raw": {
+        "revenue": {
+          "value": 70,
+          "status": "reported",
+          "source": null,
+          "note": null
+        },
+        "revenue_prev": {
+          "value": 60,
+          "status": "reported",
+          "source": null,
+          "note": null
+        },
+        "operating_profit": {
+          "value": 7.2,
+          "status": "reported",
+          "source": null,
+          "note": null
+        },
+        "interest_expensed": {
+          "value": 0.7,
+          "status": "reported",
+          "source": null,
+          "note": null
+        },
+        "interest_capitalized": {
+          "value": 0,
+          "status": "reported",
+          "source": null,
+          "note": null
+        },
+        "nonop_net_income": {
+          "value": 0,
+          "status": "reported",
+          "source": null,
+          "note": null
+        },
+        "tax_op": {
+          "value": 0.2,
+          "status": "reported",
+          "source": null,
+          "note": null
+        },
+        "tax_shield": {
+          "value": 0.2,
+          "status": "reported",
+          "source": null,
+          "note": null
+        },
+        "equity_total_0": {
+          "value": 29,
+          "status": "reported",
+          "source": null,
+          "note": null
+        },
+        "equity_total_1": {
+          "value": 33,
+          "status": "reported",
+          "source": null,
+          "note": null
+        },
+        "debt_0": {
+          "value": 13,
+          "status": "reported",
+          "source": null,
+          "note": null
+        },
+        "debt_1": {
+          "value": 15,
+          "status": "reported",
+          "source": null,
+          "note": null
+        },
+        "nonop_assets_0": {
+          "value": 4,
+          "status": "reported",
+          "source": null,
+          "note": null
+        },
+        "nonop_assets_1": {
+          "value": 6,
+          "status": "reported",
+          "source": null,
+          "note": null
+        },
+        "equity_parent_0": {
+          "value": 29,
+          "status": "reported",
+          "source": null,
+          "note": null
+        },
+        "net_profit_parent": {
+          "value": 5.76,
+          "status": "reported",
+          "source": null,
+          "note": null
+        },
+        "dividends_fy": {
+          "value": 1.76,
+          "status": "reported",
+          "source": null,
+          "note": null
+        },
+        "market_equity": {
+          "value": 98,
+          "status": "reported",
+          "source": null,
+          "note": null
+        },
+        "beta": {
+          "value": 1.05,
+          "status": "reported",
+          "source": null,
+          "note": null
+        },
+        "rf": {
+          "value": 0.025,
+          "status": "reported",
+          "source": null,
+          "note": null
+        },
+        "erp": {
+          "value": 0.055,
+          "status": "reported",
+          "source": null,
+          "note": null
+        },
+        "assets_0": {
+          "value": 58,
+          "status": "reported",
+          "source": null,
+          "note": null
+        },
+        "assets_1": {
+          "value": 66,
+          "status": "reported",
+          "source": null,
+          "note": null
+        },
+        "liabilities_0": {
+          "value": 29,
+          "status": "reported",
+          "source": null,
+          "note": null
+        },
+        "liabilities_1": {
+          "value": 33,
+          "status": "reported",
+          "source": null,
+          "note": null
+        },
+        "cfo": {
+          "value": 7.8,
+          "status": "reported",
+          "source": null,
+          "note": null
+        },
+        "capex": {
+          "value": 6.2,
+          "status": "reported",
+          "source": null,
+          "note": null
+        },
+        "current_assets": {
+          "value": 31,
+          "status": "reported",
+          "source": null,
+          "note": null
+        },
+        "current_liabilities": {
+          "value": 18,
+          "status": "reported",
+          "source": null,
+          "note": null
+        },
+        "cash": {
+          "value": 6,
+          "status": "reported",
+          "source": null,
+          "note": null
+        },
+        "short_debt": {
+          "value": 7,
+          "status": "reported",
+          "source": null,
+          "note": null
+        }
+      },
+      "c": {
+        "ebit": 7.9,
+        "tax_op": 0.2,
+        "tax_op_method": "normal",
+        "nopat": 6.32,
+        "ic0": 38,
+        "ic1": 42,
+        "ic_avg": 40.0,
+        "roic": 0.158,
+        "re": 0.08275,
+        "rd": 0.049999999999999996,
+        "wacc": 0.07707522123893806,
+        "wacc_e": 98,
+        "wacc_d": 15,
+        "wacc_t_shield": 0.2,
+        "wacc_method": "capm+historical_rd_proxy",
+        "y": 8.092477876106194,
+        "eva": 3.2369911504424778,
+        "g": 0.16666666666666674,
+        "rr": 0.6944444444444444,
+        "sgr": 0.13793103448275862,
+        "x": -2.873563218390812,
+        "margin": 0.09028571428571429,
+        "turn": 1.75,
+        "nm": 0.08228571428571428,
+        "avg_assets": 62.0,
+        "at": 1.1290322580645162,
+        "lev": 2.1379310344827585,
+        "fcf": 1.5999999999999996,
+        "dr": 0.5,
+        "cr": 1.7222222222222223,
+        "cover": 11.285714285714286,
+        "cfo_np": 1.3541666666666667,
+        "cfo_np_base": "net_profit_parent",
+        "cash": 6,
+        "restricted_cash": null,
+        "short_debt": 7
+      },
+      "missing": [],
+      "estimates": [],
+      "notes": [],
+      "warnings": [],
+      "name": "启衡工业"
+    }
+  ],
+  "peer_stats": {
+    "n": 4,
+    "roic": 0.11149687010954618,
+    "wacc": 0.07899432057617899,
+    "y": 3.296918012499778,
+    "x": 0.3037766830870283,
+    "sgr": 0.09827586206896552,
+    "g": 0.109280303030303,
+    "margin": 0.0726137873754153,
+    "turn": 1.3831569664902998,
+    "nm": 0.0638172757475083,
+    "at": 0.9271549444738234,
+    "lev": 2.052836484983315,
+    "rr": 0.7055555555555555
+  },
+  "quadrant": {
+    "x_pp": -14.615384615384619,
+    "y_pp": 13.090909090909092,
+    "quadrant": "UL",
+    "label": "增值型现金短缺",
+    "focus": "要钱",
+    "desc": "当期资本回报覆盖资本成本，但实际增长超出可持续增长能力",
+    "strategy": "先提高经营效率、释放营运资金和合理留存，再评估债务或权益融资",
+    "boundary": [],
+    "critical": [],
+    "complete": true,
+    "notes": []
+  },
+  "attribution": [
+    {
+      "from_year": 2023,
+      "to_year": 2024,
+      "eva0": 1.4775,
+      "eva1": 2.095113501144165,
+      "roic_contrib": 0.4940625000000001,
+      "wacc_contrib": -0.007393592677345656,
+      "scale_contrib": 0.1309445938215103
+    },
+    {
+      "from_year": 2024,
+      "to_year": 2025,
+      "eva0": 2.095113501144165,
+      "eva1": 4.450909090909091,
+      "roic_contrib": 2.0569999999999995,
+      "wacc_contrib": 0.036977407946744645,
+      "scale_contrib": 0.26181818181818184
+    }
+  ],
+  "triggers": [
+    {
+      "evidence": "Y=+13.09pp、X=-14.62pp 且简化自由现金流 -1.7 为负",
+      "direction": "先改善内部资金，再评估融资",
+      "limit": "X 不直接等于现金缺口"
+    },
+    {
+      "evidence": "CFO−资本开支 = -1.7 为负",
+      "direction": "审查投资节奏、留存政策及现金预算",
+      "limit": "不机械削减优质项目"
+    },
+    {
+      "evidence": "短期有息债务 6 高于在手现金 5",
+      "direction": "核查债务到期计划与授信",
+      "limit": "需核实授信、契约与现金预算"
+    }
+  ],
+  "assumptions": [
+    "All entities and values synthetic; opening components derived from prior balances or existing demo aggregates; nonoperating assets assumed identified noninterest-bearing idle cash, corresponding income zero; capitalized interest zero."
+  ],
+  "sources": [],
+  "image": null,
+  "analysis": null
+}

@@ -1,0 +1,291 @@
+{
+  "schema": "fsm-report-data/4.3",
+  "status": "synthetic",
+  "meta": {
+    "company": "示例制造企业（虚构算例）",
+    "code": "N/A",
+    "industry": "工业设备制造",
+    "industry_classification": null,
+    "fiscal_year": 2025,
+    "currency": "CNY",
+    "amount_unit": "亿元",
+    "scope": "合并报表",
+    "generated_at": "2026-12-07T10:20:29",
+    "data_grade": "A",
+    "grade_reasons": [
+      "两轴核心数据齐全，WACC 参数可追溯（WACC 仍为估算）"
+    ],
+    "warnings": [],
+    "critical_band_pp": 0.5
+  },
+  "target": {
+    "name": "示例制造企业（虚构算例）",
+    "history": [
+      {
+        "year": 2025,
+        "raw": {
+          "revenue": {
+            "value": 65.0,
+            "status": "reported",
+            "source": null,
+            "note": null
+          },
+          "revenue_prev": {
+            "value": 50.0,
+            "status": "reported",
+            "source": null,
+            "note": null
+          },
+          "operating_profit": {
+            "value": 8.0,
+            "status": "reported",
+            "source": null,
+            "note": null
+          },
+          "interest_expensed": {
+            "value": 0.5,
+            "status": "reported",
+            "source": null,
+            "note": null
+          },
+          "nonop_net_income": {
+            "value": 0.0,
+            "status": "reported",
+            "source": null,
+            "note": null
+          },
+          "tax_expense": {
+            "value": 1.2,
+            "status": "reported",
+            "source": null,
+            "note": null
+          },
+          "profit_before_tax": {
+            "value": 8.0,
+            "status": "reported",
+            "source": null,
+            "note": null
+          },
+          "tax_op": {
+            "value": 0.15,
+            "status": "reported",
+            "source": null,
+            "note": null
+          },
+          "tax_shield": {
+            "value": 0.15,
+            "status": "reported",
+            "source": null,
+            "note": null
+          },
+          "equity_total_0": {
+            "value": 26.0,
+            "status": "reported",
+            "source": null,
+            "note": null
+          },
+          "equity_total_1": {
+            "value": 30.0,
+            "status": "reported",
+            "source": null,
+            "note": null
+          },
+          "debt_0": {
+            "value": 10.0,
+            "status": "reported",
+            "source": null,
+            "note": null
+          },
+          "debt_1": {
+            "value": 10.0,
+            "status": "reported",
+            "source": null,
+            "note": null
+          },
+          "nonop_assets_0": {
+            "value": 3.0,
+            "status": "reported",
+            "source": null,
+            "note": null
+          },
+          "nonop_assets_1": {
+            "value": 5.0,
+            "status": "reported",
+            "source": null,
+            "note": null
+          },
+          "equity_parent_0": {
+            "value": 26.0,
+            "status": "reported",
+            "source": null,
+            "note": null
+          },
+          "net_profit_parent": {
+            "value": 6.8,
+            "status": "reported",
+            "source": null,
+            "note": null
+          },
+          "dividends_fy": {
+            "value": 2.8,
+            "status": "reported",
+            "source": null,
+            "note": null
+          },
+          "market_equity": {
+            "value": 100.0,
+            "status": "reported",
+            "source": null,
+            "note": null
+          },
+          "beta": {
+            "value": 1.1,
+            "status": "reported",
+            "source": null,
+            "note": null
+          },
+          "rf": {
+            "value": 0.025,
+            "status": "reported",
+            "source": null,
+            "note": null
+          },
+          "erp": {
+            "value": 0.055,
+            "status": "reported",
+            "source": null,
+            "note": null
+          },
+          "interest_capitalized": {
+            "value": 0.0,
+            "status": "reported",
+            "source": null,
+            "note": null
+          },
+          "assets_0": {
+            "value": 51.0,
+            "status": "reported",
+            "source": null,
+            "note": null
+          },
+          "assets_1": {
+            "value": 60.0,
+            "status": "reported",
+            "source": null,
+            "note": null
+          },
+          "liabilities_1": {
+            "value": 30.0,
+            "status": "reported",
+            "source": null,
+            "note": null
+          },
+          "cfo": {
+            "value": 5.4,
+            "status": "reported",
+            "source": null,
+            "note": null
+          },
+          "capex": {
+            "value": 7.1,
+            "status": "reported",
+            "source": null,
+            "note": null
+          }
+        },
+        "c": {
+          "ebit": 8.5,
+          "tax_op": 0.15,
+          "tax_op_method": "normal",
+          "nopat": 7.225,
+          "ic0": 33.0,
+          "ic1": 35.0,
+          "ic_avg": 34.0,
+          "roic": 0.2125,
+          "re": 0.0855,
+          "rd": 0.05,
+          "wacc": 0.08159090909090909,
+          "wacc_e": 100.0,
+          "wacc_d": 10.0,
+          "wacc_t_shield": 0.15,
+          "wacc_method": "capm+historical_rd_proxy",
+          "y": 13.090909090909092,
+          "eva": 4.450909090909091,
+          "g": 0.30000000000000004,
+          "rr": 0.5882352941176471,
+          "sgr": 0.15384615384615385,
+          "x": -14.615384615384619,
+          "margin": 0.11115384615384614,
+          "turn": 1.911764705882353,
+          "nm": 0.10461538461538461,
+          "avg_assets": 55.5,
+          "at": 1.1711711711711712,
+          "lev": 2.1346153846153846,
+          "fcf": -1.6999999999999993,
+          "dr": 0.5,
+          "cr": null,
+          "cover": 17.0,
+          "cfo_np": 0.7941176470588236,
+          "cfo_np_base": "net_profit_parent",
+          "cash": null,
+          "restricted_cash": null,
+          "short_debt": null
+        },
+        "missing": [],
+        "estimates": [],
+        "notes": [],
+        "warnings": []
+      }
+    ]
+  },
+  "peers": [],
+  "peer_stats": {
+    "n": 0,
+    "roic": null,
+    "wacc": null,
+    "y": null,
+    "x": null,
+    "sgr": null,
+    "g": null,
+    "margin": null,
+    "turn": null,
+    "nm": null,
+    "at": null,
+    "lev": null,
+    "rr": null
+  },
+  "quadrant": {
+    "x_pp": -14.615384615384619,
+    "y_pp": 13.090909090909092,
+    "quadrant": "UL",
+    "label": "增值型现金短缺",
+    "focus": "要钱",
+    "desc": "当期资本回报覆盖资本成本，但实际增长超出可持续增长能力",
+    "strategy": "先提高经营效率、释放营运资金和合理留存，再评估债务或权益融资",
+    "boundary": [],
+    "critical": [],
+    "complete": true,
+    "notes": []
+  },
+  "attribution": [],
+  "triggers": [
+    {
+      "evidence": "Y=+13.09pp、X=-14.62pp 且简化自由现金流 -1.7 为负",
+      "direction": "先改善内部资金，再评估融资",
+      "limit": "X 不直接等于现金缺口"
+    },
+    {
+      "evidence": "CFO−资本开支 = -1.7 为负",
+      "direction": "审查投资节奏、留存政策及现金预算",
+      "limit": "不机械削减优质项目"
+    }
+  ],
+  "assumptions": [
+    "可扣除非经营现金均为已识别的无息闲置资金，对应收益为零",
+    "非经营净收益及资本化利息为零，无少数股东权益、受限资金或其他特殊事项",
+    "经营与税盾税率均为 15%，数值与市场参数均为课程假设"
+  ],
+  "sources": [],
+  "image": null,
+  "analysis": null
+}

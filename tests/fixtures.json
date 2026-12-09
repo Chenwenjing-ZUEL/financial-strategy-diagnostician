@@ -1,0 +1,440 @@
+{
+ "description": "财务战略诊断官 · 测试输入与预期输出（对应设计方案 V4.3 第 10 章）。run_tests.py 读取本文件。",
+ "quadrant_cases": [
+  {
+   "name": "正常增值短缺",
+   "y": 5,
+   "x": -3,
+   "expect": {
+    "quadrant": "UL",
+    "label": "增值型现金短缺",
+    "focus": "要钱",
+    "boundary": [],
+    "critical": []
+   }
+  },
+  {
+   "name": "正常增值剩余",
+   "y": 5,
+   "x": 3,
+   "expect": {
+    "quadrant": "UR",
+    "label": "增值型现金剩余",
+    "focus": "花钱或分钱",
+    "boundary": [],
+    "critical": []
+   }
+  },
+  {
+   "name": "正常减损短缺",
+   "y": -5,
+   "x": -3,
+   "expect": {
+    "quadrant": "LL",
+    "label": "减损型现金短缺",
+    "focus": "重组或出售",
+    "boundary": [],
+    "critical": []
+   }
+  },
+  {
+   "name": "正常减损剩余",
+   "y": -5,
+   "x": 3,
+   "expect": {
+    "quadrant": "LR",
+    "label": "减损型现金剩余",
+    "focus": "省钱、分钱",
+    "boundary": [],
+    "critical": []
+   }
+  },
+  {
+   "name": "价值临界",
+   "y": 0.2,
+   "x": -3,
+   "expect": {
+    "quadrant": "UL",
+    "label": "增值型现金短缺",
+    "boundary": [],
+    "critical": [
+     "y"
+    ]
+   }
+  },
+  {
+   "name": "资金平衡边界",
+   "y": 5,
+   "x": 0,
+   "expect": {
+    "quadrant": null,
+    "label": "边界",
+    "boundary": [
+     "x"
+    ],
+    "critical": []
+   }
+  },
+  {
+   "name": "WACC 缺失仅报增长维度",
+   "y": null,
+   "x": 3,
+   "expect": {
+    "quadrant": null,
+    "label": null,
+    "complete": false
+   }
+  },
+  {
+   "name": "SGR 前提失效仅报价值维度",
+   "y": -5,
+   "x": null,
+   "expect": {
+    "quadrant": null,
+    "label": null,
+    "complete": false
+   }
+  }
+ ],
+ "calculation_cases": [
+  {
+   "name": "10.1 完整算例（虚构制造企业）",
+   "input": {
+    "status": "synthetic",
+    "meta": {
+     "company": "示例制造企业（虚构算例）",
+     "fiscal_year": 2025,
+     "amount_unit": "亿元"
+    },
+    "years": [
+     {
+      "year": 2025,
+      "raw": {
+       "revenue": 65.0,
+       "revenue_prev": 50.0,
+       "operating_profit": 8.0,
+       "interest_expensed": 0.5,
+       "nonop_net_income": 0.0,
+       "tax_expense": 1.2,
+       "profit_before_tax": 8.0,
+       "tax_op": 0.15,
+       "tax_shield": 0.15,
+       "equity_total_0": 26.0,
+       "equity_total_1": 30.0,
+       "debt_0": 10.0,
+       "debt_1": 10.0,
+       "nonop_assets_0": 3.0,
+       "nonop_assets_1": 5.0,
+       "equity_parent_0": 26.0,
+       "net_profit_parent": 6.8,
+       "dividends_fy": 2.8,
+       "market_equity": 100.0,
+       "beta": 1.1,
+       "rf": 0.025,
+       "erp": 0.055,
+       "interest_capitalized": 0.0,
+       "assets_0": 51.0,
+       "assets_1": 60.0,
+       "liabilities_1": 30.0,
+       "cfo": 5.4,
+       "capex": 7.1
+      }
+     }
+    ]
+   },
+   "expect": {
+    "ebit": 8.5,
+    "nopat": 7.225,
+    "ic_avg": 34.0,
+    "roic": 0.2125,
+    "re": 0.0855,
+    "rd": 0.05,
+    "wacc": 0.08159090909090909,
+    "y": 13.090909090909092,
+    "eva": 4.450909090909091,
+    "g": 0.3,
+    "rr": 0.5882352941176471,
+    "sgr": 0.15384615384615385,
+    "x": -14.615384615384619,
+    "quadrant": "UL",
+    "note": "Y 为正、X 为负 → 左上增值型现金短缺，但不得据此认定企业已发生现金流断裂（10.1）"
+   }
+  },
+  {
+   "name": "WACC 参数缺失（β 缺失）→ 仅报增长维度，不得替换为行业 ROIC",
+   "input": {
+    "meta": {
+     "company": "缺β算例",
+     "fiscal_year": 2025
+    },
+    "years": [
+     {
+      "year": 2025,
+      "raw": {
+       "revenue": 65.0,
+       "revenue_prev": 50.0,
+       "operating_profit": 8.0,
+       "interest_expensed": 0.5,
+       "tax_op": 0.15,
+       "equity_total_0": 26.0,
+       "equity_total_1": 30.0,
+       "debt_0": 10.0,
+       "debt_1": 10.0,
+       "equity_parent_0": 26.0,
+       "net_profit_parent": 6.8,
+       "dividends_fy": 2.8,
+       "market_equity": 100.0,
+       "rf": 0.025,
+       "erp": 0.055
+      }
+     }
+    ]
+   },
+   "expect": {
+    "y": null,
+    "wacc": null,
+    "x": -14.615384615384619,
+    "sgr": 0.15384615384615385,
+    "quadrant": null,
+    "note": "WACC 缺失时仅报告增长资金维度，不判完整象限"
+   }
+  },
+  {
+   "name": "分红未知 → SGR 缺失，不默认为零",
+   "input": {
+    "meta": {
+     "company": "分红未知算例",
+     "fiscal_year": 2025
+    },
+    "years": [
+     {
+      "year": 2025,
+      "raw": {
+       "revenue": 65.0,
+       "revenue_prev": 50.0,
+       "operating_profit": 8.0,
+       "interest_expensed": 0.5,
+       "tax_op": 0.15,
+       "equity_total_0": 26.0,
+       "equity_total_1": 30.0,
+       "debt_0": 10.0,
+       "debt_1": 10.0,
+       "nonop_assets_0": 3.0,
+       "nonop_assets_1": 5.0,
+       "equity_parent_0": 26.0,
+       "net_profit_parent": 6.8,
+       "dividends_fy": null,
+       "market_equity": 100.0,
+       "beta": 1.1,
+       "rf": 0.025,
+       "erp": 0.055
+      }
+     }
+    ]
+   },
+   "expect": {
+    "sgr": null,
+    "x": null,
+    "y": 13.090909090909092,
+    "quadrant": null
+   }
+  },
+  {
+   "name": "亏损 → SGR 停止计算，仅报价值减损",
+   "input": {
+    "meta": {
+     "company": "亏损算例",
+     "fiscal_year": 2025
+    },
+    "years": [
+     {
+      "year": 2025,
+      "raw": {
+       "revenue": 50.0,
+       "revenue_prev": 50.0,
+       "operating_profit": -2.0,
+       "interest_expensed": 0.5,
+       "tax_op": 0.15,
+       "equity_total_0": 26.0,
+       "equity_total_1": 24.0,
+       "debt_0": 10.0,
+       "debt_1": 10.0,
+       "equity_parent_0": 26.0,
+       "net_profit_parent": -1.8,
+       "dividends_fy": 0.0,
+       "market_equity": 60.0,
+       "beta": 1.1,
+       "rf": 0.025,
+       "erp": 0.055
+      }
+     }
+    ]
+   },
+   "expect": {
+    "sgr": null,
+    "x": null,
+    "quadrant": null,
+    "note": "亏损时留存增长公式不用于机械判断现金余缺"
+   }
+  },
+  {
+   "name": "零债务 → 债务权重为零，WACC=Re",
+   "input": {
+    "meta": {
+     "company": "零债务算例",
+     "fiscal_year": 2025
+    },
+    "years": [
+     {
+      "year": 2025,
+      "raw": {
+       "revenue": 60.0,
+       "revenue_prev": 50.0,
+       "operating_profit": 6.0,
+       "interest_expensed": 0.0,
+       "tax_op": 0.15,
+       "equity_total_0": 30.0,
+       "equity_total_1": 34.0,
+       "debt_0": 0.0,
+       "debt_1": 0.0,
+       "equity_parent_0": 30.0,
+       "net_profit_parent": 5.0,
+       "dividends_fy": 1.0,
+       "market_equity": 80.0,
+       "beta": 1.0,
+       "rf": 0.025,
+       "erp": 0.055
+      }
+     }
+    ]
+   },
+   "expect": {
+    "wacc": 0.08,
+    "re": 0.08,
+    "rd": null
+   }
+  },
+  {
+   "name": "高增长低留存 → 横轴为负（$g$ 20% vs SGR 6%）",
+   "input": {
+    "status": "synthetic",
+    "meta": {
+     "company": "课程口径算例（虚构）",
+     "fiscal_year": 2025,
+     "amount_unit": "亿元"
+    },
+    "years": [
+     {
+      "year": 2025,
+      "raw": {
+       "revenue": 120.0,
+       "revenue_prev": 100.0,
+       "operating_profit": 10.0,
+       "interest_expensed": 1.0,
+       "tax_op": 0.15,
+       "tax_shield": 0.15,
+       "equity_total_0": 60.0,
+       "equity_total_1": 70.0,
+       "debt_0": 10.0,
+       "debt_1": 10.0,
+       "equity_parent_0": 100.0,
+       "equity_parent_1": 120.0,
+       "net_profit_parent": 12.0,
+       "dividends_fy": 6.0,
+       "market_equity": 80.0,
+       "pb_market": 2.5,
+       "beta": 1.0,
+       "rf": 0.03,
+       "erp": 0.04,
+       "assets_0": 80.0,
+       "assets_1": 90.0,
+       "liabilities_1": 20.0
+      }
+     }
+    ]
+   },
+   "expect": {
+    "x": -14.0
+   }
+  },
+  {
+   "name": "现金流与资本开支写入计算结果（回归：曾被漏写导致报告显示“未取得”）",
+   "input": {
+    "status": "synthetic",
+    "meta": {
+     "company": "课程口径算例（虚构）",
+     "fiscal_year": 2025,
+     "amount_unit": "亿元"
+    },
+    "years": [
+     {
+      "year": 2025,
+      "raw": {
+       "revenue": 65.0,
+       "revenue_prev": 50.0,
+       "operating_profit": 8.0,
+       "interest_expensed": 0.5,
+       "tax_op": 0.15,
+       "equity_total_0": 26.0,
+       "equity_total_1": 30.0,
+       "debt_0": 10.0,
+       "debt_1": 10.0,
+       "equity_parent_0": 26.0,
+       "net_profit_parent": 6.8,
+       "dividends_fy": 2.8,
+       "market_equity": 100.0,
+       "beta": 1.1,
+       "rf": 0.025,
+       "erp": 0.055,
+       "cfo": 5.4,
+       "capex": 7.1
+      }
+     }
+    ]
+   },
+   "expect": {
+    "cfo": 5.4,
+    "capex": 7.1,
+    "fcf": -1.7000000000000002
+   }
+  },
+  {
+   "name": "有息负债存在但利息费用为零 → 债务成本不得视为零",
+   "input": {
+    "status": "synthetic",
+    "meta": {
+     "company": "课程口径算例（虚构）",
+     "fiscal_year": 2025,
+     "amount_unit": "亿元"
+    },
+    "years": [
+     {
+      "year": 2025,
+      "raw": {
+       "revenue": 100.0,
+       "revenue_prev": 90.0,
+       "operating_profit": 9.0,
+       "interest_expensed": 0.0,
+       "tax_op": 0.15,
+       "equity_total_0": 40.0,
+       "equity_total_1": 45.0,
+       "debt_0": 20.0,
+       "debt_1": 20.0,
+       "equity_parent_0": 40.0,
+       "net_profit_parent": 8.0,
+       "dividends_fy": 2.0,
+       "market_equity": 90.0,
+       "beta": 1.0,
+       "rf": 0.02,
+       "erp": 0.055
+      }
+     }
+    ]
+   },
+   "expect": {
+    "rd": null,
+    "wacc": null
+   }
+  }
+ ]
+}

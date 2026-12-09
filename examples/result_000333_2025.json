@@ -1,0 +1,2134 @@
+{
+  "schema": "fsm-report-data/4.3",
+  "status": "real",
+  "meta": {
+    "company": "美的集团",
+    "code": "000333",
+    "industry": "白色家电",
+    "industry_classification": "东方财富行业分类",
+    "fiscal_year": 2025,
+    "currency": "CNY",
+    "amount_unit": "亿元",
+    "scope": "合并报表",
+    "generated_at": "2026-12-07T20:33:22",
+    "data_grade": "B",
+    "grade_reasons": [
+      "个别参数使用有依据的代理或估算（标 B）",
+      "资本化利息缺失，债务成本以费用化利息代理并标 B（3.2 节）",
+      "资本化利息缺失，债务成本以费用化利息代理并标 B（3.2 节）",
+      "资本化利息缺失，债务成本以费用化利息代理并标 B（3.2 节）"
+    ],
+    "warnings": [],
+    "critical_band_pp": 0.5
+  },
+  "target": {
+    "name": "美的集团",
+    "cagr": {
+      "value": 0.10765419962112,
+      "span_years": 2,
+      "from_year": 2023,
+      "to_year": 2025
+    },
+    "history": [
+      {
+        "year": 2023,
+        "raw": {
+          "revenue": {
+            "value": 3720.3728,
+            "status": "reported",
+            "source": "东方财富公开接口 / 同期行情",
+            "note": null
+          },
+          "operating_profit": {
+            "value": 403.1744,
+            "status": "reported",
+            "source": "东方财富公开接口 / 同期行情",
+            "note": null
+          },
+          "interest_expensed": {
+            "value": 28.081,
+            "status": "reported",
+            "source": "东方财富公开接口 / 同期行情",
+            "note": null
+          },
+          "nonop_net_income": {
+            "value": 2.3707,
+            "status": "reported",
+            "source": "东方财富公开接口 / 同期行情",
+            "note": null
+          },
+          "nonop_assets_0": {
+            "value": 276.1516,
+            "status": "reported",
+            "source": "东方财富公开接口 / 同期行情",
+            "note": null
+          },
+          "nonop_assets_1": {
+            "value": 203.8113,
+            "status": "reported",
+            "source": "东方财富公开接口 / 同期行情",
+            "note": null
+          },
+          "tax_expense": {
+            "value": 65.3181,
+            "status": "reported",
+            "source": "东方财富公开接口 / 同期行情",
+            "note": null
+          },
+          "profit_before_tax": {
+            "value": 402.7716,
+            "status": "reported",
+            "source": "东方财富公开接口 / 同期行情",
+            "note": null
+          },
+          "equity_total_0": {
+            "value": 1519.238,
+            "status": "reported",
+            "source": "东方财富公开接口 / 同期行情",
+            "note": null
+          },
+          "equity_total_1": {
+            "value": 1742.9965,
+            "status": "reported",
+            "source": "东方财富公开接口 / 同期行情",
+            "note": null
+          },
+          "debt_0": {
+            "value": 677.6715,
+            "status": "reported",
+            "source": "东方财富公开接口 / 同期行情",
+            "note": null
+          },
+          "debt_1": {
+            "value": 746.8091,
+            "status": "reported",
+            "source": "东方财富公开接口 / 同期行情",
+            "note": null
+          },
+          "equity_parent_0": {
+            "value": 1429.3524,
+            "status": "reported",
+            "source": "东方财富公开接口 / 同期行情",
+            "note": null
+          },
+          "equity_parent_1": {
+            "value": 1628.7883,
+            "status": "reported",
+            "source": "东方财富公开接口 / 同期行情",
+            "note": null
+          },
+          "net_profit_parent": {
+            "value": 337.1993,
+            "status": "reported",
+            "source": "东方财富公开接口 / 同期行情",
+            "note": null
+          },
+          "net_profit_total": {
+            "value": 337.4535,
+            "status": "reported",
+            "source": "东方财富公开接口 / 同期行情",
+            "note": null
+          },
+          "assets_0": {
+            "value": 4225.5527,
+            "status": "reported",
+            "source": "东方财富公开接口 / 同期行情",
+            "note": null
+          },
+          "assets_1": {
+            "value": 4860.3818,
+            "status": "reported",
+            "source": "东方财富公开接口 / 同期行情",
+            "note": null
+          },
+          "liabilities_0": {
+            "value": 2706.3146,
+            "status": "reported",
+            "source": "东方财富公开接口 / 同期行情",
+            "note": null
+          },
+          "liabilities_1": {
+            "value": 3117.3854,
+            "status": "reported",
+            "source": "东方财富公开接口 / 同期行情",
+            "note": null
+          },
+          "cfo": {
+            "value": 579.0261,
+            "status": "reported",
+            "source": "东方财富公开接口 / 同期行情",
+            "note": null
+          },
+          "capex": {
+            "value": 63.1405,
+            "status": "reported",
+            "source": "东方财富公开接口 / 同期行情",
+            "note": null
+          },
+          "current_assets": {
+            "value": 2813.2098,
+            "status": "reported",
+            "source": "东方财富公开接口 / 同期行情",
+            "note": null
+          },
+          "current_liabilities": {
+            "value": 2512.4572,
+            "status": "reported",
+            "source": "东方财富公开接口 / 同期行情",
+            "note": null
+          },
+          "cash": {
+            "value": 816.7385,
+            "status": "reported",
+            "source": "东方财富公开接口 / 同期行情",
+            "note": null
+          },
+          "short_debt": {
+            "value": 232.7689,
+            "status": "reported",
+            "source": "东方财富公开接口 / 同期行情",
+            "note": null
+          },
+          "receivables_0": {
+            "value": 329.961,
+            "status": "reported",
+            "source": "东方财富公开接口 / 同期行情",
+            "note": null
+          },
+          "receivables_1": {
+            "value": 384.067,
+            "status": "reported",
+            "source": "东方财富公开接口 / 同期行情",
+            "note": null
+          },
+          "inventory_0": {
+            "value": 460.449,
+            "status": "reported",
+            "source": "东方财富公开接口 / 同期行情",
+            "note": null
+          },
+          "inventory_1": {
+            "value": 473.3926,
+            "status": "reported",
+            "source": "东方财富公开接口 / 同期行情",
+            "note": null
+          },
+          "cost_of_sales": {
+            "value": 2764.094,
+            "status": "reported",
+            "source": "东方财富公开接口 / 同期行情",
+            "note": null
+          },
+          "tax_op": {
+            "value": 0.162172,
+            "status": "reported",
+            "source": "东方财富公开接口 / 同期行情",
+            "note": null
+          },
+          "tax_shield": {
+            "value": 0.162172,
+            "status": "reported",
+            "source": "东方财富公开接口 / 同期行情",
+            "note": null
+          },
+          "dividends_fy": {
+            "value": 209.2595,
+            "status": "reported",
+            "source": "https://data.eastmoney.com/yjfp/",
+            "note": "归属财年现金分红：2023-12 实施分配 30元/10股"
+          },
+          "market_equity": {
+            "value": 3837.5376,
+            "status": "reported",
+            "source": "https://data.eastmoney.com/gzfx/",
+            "note": "财年末最后交易日 2023-12-29 总市值"
+          },
+          "pb_market": {
+            "value": 2.45638733,
+            "status": "reported",
+            "source": "https://data.eastmoney.com/gzfx/",
+            "note": "2023-12-29 市净率（MRQ）"
+          },
+          "close_price": {
+            "value": 54.63,
+            "status": "reported",
+            "source": "https://data.eastmoney.com/gzfx/",
+            "note": "2023-12-29 未复权收盘价"
+          },
+          "beta": {
+            "value": 1.7866,
+            "status": "derived",
+            "source": "https://quote.eastmoney.com/",
+            "note": "月度前复权收益率回归，60 个有效月（2019-01—2023-12），基准沪深300"
+          },
+          "rf": {
+            "value": 0.025553,
+            "status": "reported",
+            "source": "https://data.eastmoney.com/cjsj/zmgzsyl.html",
+            "note": "中国国债收益率:10年，2023-12-31"
+          },
+          "erp": {
+            "value": 0.055,
+            "status": "estimated",
+            "source": "课程演示假设",
+            "note": "课程演示暂设 5.5%，不冒充实际市场数据；如可获得历史风险溢价须替换"
+          },
+          "revenue_prev": {
+            "value": 3439.1753,
+            "status": "reported",
+            "source": "东方财富公开接口 / 同期行情",
+            "note": null
+          }
+        },
+        "c": {
+          "ebit": 428.8847,
+          "tax_op": 0.162172,
+          "tax_op_method": "normal",
+          "nopat": 359.33161043160004,
+          "ic0": 1920.7579000000003,
+          "ic1": 2285.9943,
+          "ic_avg": 2103.3761,
+          "roic": 0.17083564391151923,
+          "re": 0.12381600000000001,
+          "rd": 0.039426300365199785,
+          "wacc": 0.10902698436768071,
+          "wacc_e": 3837.5376,
+          "wacc_d": 746.8091,
+          "wacc_t_shield": 0.162172,
+          "wacc_method": "capm+historical_rd_proxy",
+          "y": 6.180865954383852,
+          "eva": 130.0068572575468,
+          "g": 0.08176306104547804,
+          "rr": 0.3794189371093,
+          "sgr": 0.0895089272596457,
+          "x": 0.774586621416766,
+          "roe_basis": "平均归母权益",
+          "roe": 0.22052569392899418,
+          "r": 0.12381600000000001,
+          "margin": 0.09658483967832472,
+          "turn": 1.7687625147019594,
+          "nm": 0.09063589003768655,
+          "avg_assets": 4542.96725,
+          "at": 0.8189301386665291,
+          "lev": 3.1783395403400867,
+          "cfo": 579.0261,
+          "capex": 63.1405,
+          "fcf": 515.8856000000001,
+          "dr": 0.6413869379561911,
+          "cr": 1.1197045665096306,
+          "cover": 15.273127737616182,
+          "cfo_np": 1.7158692975476622,
+          "cfo_np_base": "net_profit_total",
+          "cash": 816.7385,
+          "restricted_cash": null,
+          "short_debt": 232.7689,
+          "net_debt": -69.9294000000001,
+          "ar_days": 35.026089320941175,
+          "inv_days": 61.65712598775584,
+          "ar_turn": 10.42080366596268,
+          "inv_turn": 5.919834798535426,
+          "wc_days": 96.68321530869702
+        },
+        "missing": [],
+        "estimates": [
+          "资本化利息缺失，债务成本以费用化利息代理并标 B（3.2 节）"
+        ],
+        "notes": [],
+        "warnings": []
+      },
+      {
+        "year": 2024,
+        "raw": {
+          "revenue": {
+            "value": 4071.496,
+            "status": "reported",
+            "source": "东方财富公开接口 / 同期行情",
+            "note": null
+          },
+          "operating_profit": {
+            "value": 463.9375,
+            "status": "reported",
+            "source": "东方财富公开接口 / 同期行情",
+            "note": null
+          },
+          "interest_expensed": {
+            "value": 24.5336,
+            "status": "reported",
+            "source": "东方财富公开接口 / 同期行情",
+            "note": null
+          },
+          "nonop_net_income": {
+            "value": 27.4508,
+            "status": "reported",
+            "source": "东方财富公开接口 / 同期行情",
+            "note": null
+          },
+          "nonop_assets_0": {
+            "value": 203.8113,
+            "status": "reported",
+            "source": "东方财富公开接口 / 同期行情",
+            "note": null
+          },
+          "nonop_assets_1": {
+            "value": 125.8906,
+            "status": "reported",
+            "source": "东方财富公开接口 / 同期行情",
+            "note": null
+          },
+          "tax_expense": {
+            "value": 79.3253,
+            "status": "reported",
+            "source": "东方财富公开接口 / 同期行情",
+            "note": null
+          },
+          "profit_before_tax": {
+            "value": 466.8975,
+            "status": "reported",
+            "source": "东方财富公开接口 / 同期行情",
+            "note": null
+          },
+          "equity_total_0": {
+            "value": 1742.9965,
+            "status": "reported",
+            "source": "东方财富公开接口 / 同期行情",
+            "note": null
+          },
+          "equity_total_1": {
+            "value": 2276.6739,
+            "status": "reported",
+            "source": "东方财富公开接口 / 同期行情",
+            "note": null
+          },
+          "debt_0": {
+            "value": 746.8091,
+            "status": "reported",
+            "source": "东方财富公开接口 / 同期行情",
+            "note": null
+          },
+          "debt_1": {
+            "value": 862.5507,
+            "status": "reported",
+            "source": "东方财富公开接口 / 同期行情",
+            "note": null
+          },
+          "equity_parent_0": {
+            "value": 1628.7883,
+            "status": "reported",
+            "source": "东方财富公开接口 / 同期行情",
+            "note": null
+          },
+          "equity_parent_1": {
+            "value": 2167.5006,
+            "status": "reported",
+            "source": "东方财富公开接口 / 同期行情",
+            "note": null
+          },
+          "net_profit_parent": {
+            "value": 385.3724,
+            "status": "reported",
+            "source": "东方财富公开接口 / 同期行情",
+            "note": null
+          },
+          "net_profit_total": {
+            "value": 387.5721,
+            "status": "reported",
+            "source": "东方财富公开接口 / 同期行情",
+            "note": null
+          },
+          "assets_0": {
+            "value": 4860.3818,
+            "status": "reported",
+            "source": "东方财富公开接口 / 同期行情",
+            "note": null
+          },
+          "assets_1": {
+            "value": 6043.5185,
+            "status": "reported",
+            "source": "东方财富公开接口 / 同期行情",
+            "note": null
+          },
+          "liabilities_0": {
+            "value": 3117.3854,
+            "status": "reported",
+            "source": "东方财富公开接口 / 同期行情",
+            "note": null
+          },
+          "liabilities_1": {
+            "value": 3766.8446,
+            "status": "reported",
+            "source": "东方财富公开接口 / 同期行情",
+            "note": null
+          },
+          "cfo": {
+            "value": 605.1157,
+            "status": "reported",
+            "source": "东方财富公开接口 / 同期行情",
+            "note": null
+          },
+          "capex": {
+            "value": 78.3964,
+            "status": "reported",
+            "source": "东方财富公开接口 / 同期行情",
+            "note": null
+          },
+          "current_assets": {
+            "value": 3890.6379,
+            "status": "reported",
+            "source": "东方财富公开接口 / 同期行情",
+            "note": null
+          },
+          "current_liabilities": {
+            "value": 3518.1981,
+            "status": "reported",
+            "source": "东方财富公开接口 / 同期行情",
+            "note": null
+          },
+          "cash": {
+            "value": 1404.1031,
+            "status": "reported",
+            "source": "东方财富公开接口 / 同期行情",
+            "note": null
+          },
+          "short_debt": {
+            "value": 706.7128,
+            "status": "reported",
+            "source": "东方财富公开接口 / 同期行情",
+            "note": null
+          },
+          "receivables_0": {
+            "value": 384.067,
+            "status": "reported",
+            "source": "东方财富公开接口 / 同期行情",
+            "note": null
+          },
+          "receivables_1": {
+            "value": 425.1755,
+            "status": "reported",
+            "source": "东方财富公开接口 / 同期行情",
+            "note": null
+          },
+          "inventory_0": {
+            "value": 473.3926,
+            "status": "reported",
+            "source": "东方财富公开接口 / 同期行情",
+            "note": null
+          },
+          "inventory_1": {
+            "value": 633.3919,
+            "status": "reported",
+            "source": "东方财富公开接口 / 同期行情",
+            "note": null
+          },
+          "cost_of_sales": {
+            "value": 2995.8493,
+            "status": "reported",
+            "source": "东方财富公开接口 / 同期行情",
+            "note": null
+          },
+          "tax_op": {
+            "value": 0.169899,
+            "status": "reported",
+            "source": "东方财富公开接口 / 同期行情",
+            "note": null
+          },
+          "tax_shield": {
+            "value": 0.169899,
+            "status": "reported",
+            "source": "东方财富公开接口 / 同期行情",
+            "note": null
+          },
+          "dividends_fy": {
+            "value": 268.7036,
+            "status": "reported",
+            "source": "https://data.eastmoney.com/yjfp/",
+            "note": "归属财年现金分红：2024-12 实施分配 35元/10股"
+          },
+          "market_equity": {
+            "value": 5758.81,
+            "status": "reported",
+            "source": "https://data.eastmoney.com/gzfx/",
+            "note": "财年末最后交易日 2024-12-31 总市值"
+          },
+          "pb_market": {
+            "value": 2.65688974,
+            "status": "reported",
+            "source": "https://data.eastmoney.com/gzfx/",
+            "note": "2024-12-31 市净率（MRQ）"
+          },
+          "close_price": {
+            "value": 75.22,
+            "status": "reported",
+            "source": "https://data.eastmoney.com/gzfx/",
+            "note": "2024-12-31 未复权收盘价"
+          },
+          "beta": {
+            "value": 1.4968,
+            "status": "derived",
+            "source": "https://quote.eastmoney.com/",
+            "note": "月度前复权收益率回归，60 个有效月（2020-01—2024-12），基准沪深300"
+          },
+          "rf": {
+            "value": 0.016752,
+            "status": "reported",
+            "source": "https://data.eastmoney.com/cjsj/zmgzsyl.html",
+            "note": "中国国债收益率:10年，2024-12-31"
+          },
+          "erp": {
+            "value": 0.055,
+            "status": "estimated",
+            "source": "课程演示假设",
+            "note": "课程演示暂设 5.5%，不冒充实际市场数据；如可获得历史风险溢价须替换"
+          },
+          "revenue_prev": {
+            "value": 3720.3728,
+            "status": "reported",
+            "source": "东方财富公开接口 / 同期行情",
+            "note": null
+          }
+        },
+        "c": {
+          "ebit": 461.02029999999996,
+          "tax_op": 0.169899,
+          "tax_op_method": "normal",
+          "nopat": 382.69341205029997,
+          "ic0": 2285.9943,
+          "ic1": 3013.3339999999994,
+          "ic_avg": 2649.6641499999996,
+          "roic": 0.14443091289524373,
+          "re": 0.099076,
+          "rd": 0.030488645236447436,
+          "wacc": 0.08946648346155699,
+          "wacc_e": 5758.81,
+          "wacc_d": 862.5507,
+          "wacc_t_shield": 0.169899,
+          "wacc_method": "capm+historical_rd_proxy",
+          "y": 5.496442943368675,
+          "eva": 145.63727819564454,
+          "g": 0.09437849884291172,
+          "rr": 0.30274300909976953,
+          "sgr": 0.07162919822054226,
+          "x": -2.274930062236946,
+          "roe_basis": "平均归母权益",
+          "roe": 0.20302585506598303,
+          "r": 0.099076,
+          "margin": 0.09399331647392015,
+          "turn": 1.536608328266811,
+          "nm": 0.09465130261702333,
+          "avg_assets": 5451.950150000001,
+          "at": 0.7467962633517475,
+          "lev": 3.3472429474106615,
+          "cfo": 605.1157,
+          "capex": 78.3964,
+          "fcf": 526.7193,
+          "dr": 0.6232866830803943,
+          "cr": 1.1058609519458271,
+          "cover": 18.791384061042812,
+          "cfo_np": 1.5612984009942923,
+          "cfo_np_base": "net_profit_total",
+          "cash": 1404.1031,
+          "restricted_cash": null,
+          "short_debt": 706.7128,
+          "net_debt": -541.5524,
+          "ar_days": 36.27333939416863,
+          "inv_days": 67.42267418124136,
+          "ar_turn": 10.062486831821117,
+          "inv_turn": 5.413609063010911,
+          "wc_days": 103.69601357540999
+        },
+        "missing": [],
+        "estimates": [
+          "资本化利息缺失，债务成本以费用化利息代理并标 B（3.2 节）"
+        ],
+        "notes": [],
+        "warnings": []
+      },
+      {
+        "year": 2025,
+        "raw": {
+          "revenue": {
+            "value": 4564.5173,
+            "status": "reported",
+            "source": "东方财富公开接口 / 同期行情",
+            "note": null
+          },
+          "operating_profit": {
+            "value": 529.7877,
+            "status": "reported",
+            "source": "东方财富公开接口 / 同期行情",
+            "note": null
+          },
+          "interest_expensed": {
+            "value": 22.1133,
+            "status": "reported",
+            "source": "东方财富公开接口 / 同期行情",
+            "note": null
+          },
+          "nonop_net_income": {
+            "value": 24.7702,
+            "status": "reported",
+            "source": "东方财富公开接口 / 同期行情",
+            "note": null
+          },
+          "nonop_assets_0": {
+            "value": 125.8906,
+            "status": "reported",
+            "source": "东方财富公开接口 / 同期行情",
+            "note": null
+          },
+          "nonop_assets_1": {
+            "value": 118.1419,
+            "status": "reported",
+            "source": "东方财富公开接口 / 同期行情",
+            "note": null
+          },
+          "tax_expense": {
+            "value": 85.6515,
+            "status": "reported",
+            "source": "东方财富公开接口 / 同期行情",
+            "note": null
+          },
+          "profit_before_tax": {
+            "value": 530.8534,
+            "status": "reported",
+            "source": "东方财富公开接口 / 同期行情",
+            "note": null
+          },
+          "equity_total_0": {
+            "value": 2276.6739,
+            "status": "reported",
+            "source": "东方财富公开接口 / 同期行情",
+            "note": null
+          },
+          "equity_total_1": {
+            "value": 2364.2422,
+            "status": "reported",
+            "source": "东方财富公开接口 / 同期行情",
+            "note": null
+          },
+          "debt_0": {
+            "value": 862.5507,
+            "status": "reported",
+            "source": "东方财富公开接口 / 同期行情",
+            "note": null
+          },
+          "debt_1": {
+            "value": 674.81,
+            "status": "reported",
+            "source": "东方财富公开接口 / 同期行情",
+            "note": null
+          },
+          "equity_parent_0": {
+            "value": 2167.5006,
+            "status": "reported",
+            "source": "东方财富公开接口 / 同期行情",
+            "note": null
+          },
+          "equity_parent_1": {
+            "value": 2232.213,
+            "status": "reported",
+            "source": "东方财富公开接口 / 同期行情",
+            "note": null
+          },
+          "net_profit_parent": {
+            "value": 439.4541,
+            "status": "reported",
+            "source": "东方财富公开接口 / 同期行情",
+            "note": null
+          },
+          "net_profit_total": {
+            "value": 445.202,
+            "status": "reported",
+            "source": "东方财富公开接口 / 同期行情",
+            "note": null
+          },
+          "assets_0": {
+            "value": 6043.5185,
+            "status": "reported",
+            "source": "东方财富公开接口 / 同期行情",
+            "note": null
+          },
+          "assets_1": {
+            "value": 6087.9177,
+            "status": "reported",
+            "source": "东方财富公开接口 / 同期行情",
+            "note": null
+          },
+          "liabilities_0": {
+            "value": 3766.8446,
+            "status": "reported",
+            "source": "东方财富公开接口 / 同期行情",
+            "note": null
+          },
+          "liabilities_1": {
+            "value": 3723.6754,
+            "status": "reported",
+            "source": "东方财富公开接口 / 同期行情",
+            "note": null
+          },
+          "cfo": {
+            "value": 533.4593,
+            "status": "reported",
+            "source": "东方财富公开接口 / 同期行情",
+            "note": null
+          },
+          "capex": {
+            "value": 111.4189,
+            "status": "reported",
+            "source": "东方财富公开接口 / 同期行情",
+            "note": null
+          },
+          "current_assets": {
+            "value": 4166.6234,
+            "status": "reported",
+            "source": "东方财富公开接口 / 同期行情",
+            "note": null
+          },
+          "current_liabilities": {
+            "value": 3433.837,
+            "status": "reported",
+            "source": "东方财富公开接口 / 同期行情",
+            "note": null
+          },
+          "cash": {
+            "value": 852.4715,
+            "status": "reported",
+            "source": "东方财富公开接口 / 同期行情",
+            "note": null
+          },
+          "short_debt": {
+            "value": 497.2633,
+            "status": "reported",
+            "source": "东方财富公开接口 / 同期行情",
+            "note": null
+          },
+          "receivables_0": {
+            "value": 425.1755,
+            "status": "reported",
+            "source": "东方财富公开接口 / 同期行情",
+            "note": null
+          },
+          "receivables_1": {
+            "value": 456.9686,
+            "status": "reported",
+            "source": "东方财富公开接口 / 同期行情",
+            "note": null
+          },
+          "inventory_0": {
+            "value": 633.3919,
+            "status": "reported",
+            "source": "东方财富公开接口 / 同期行情",
+            "note": null
+          },
+          "inventory_1": {
+            "value": 646.2883,
+            "status": "reported",
+            "source": "东方财富公开接口 / 同期行情",
+            "note": null
+          },
+          "cost_of_sales": {
+            "value": 3359.8953,
+            "status": "reported",
+            "source": "东方财富公开接口 / 同期行情",
+            "note": null
+          },
+          "tax_op": {
+            "value": 0.161347,
+            "status": "reported",
+            "source": "东方财富公开接口 / 同期行情",
+            "note": null
+          },
+          "tax_shield": {
+            "value": 0.161347,
+            "status": "reported",
+            "source": "东方财富公开接口 / 同期行情",
+            "note": null
+          },
+          "dividends_fy": {
+            "value": 327.736,
+            "status": "reported",
+            "source": "https://data.eastmoney.com/yjfp/",
+            "note": "归属财年现金分红：2025-12 实施分配 38元/10股；2025-06 实施分配 5元/10股"
+          },
+          "market_equity": {
+            "value": 5937.1691,
+            "status": "reported",
+            "source": "https://data.eastmoney.com/gzfx/",
+            "note": "财年末最后交易日 2025-12-31 总市值"
+          },
+          "pb_market": {
+            "value": 2.65976811,
+            "status": "reported",
+            "source": "https://data.eastmoney.com/gzfx/",
+            "note": "2025-12-31 市净率（MRQ）"
+          },
+          "close_price": {
+            "value": 78.15,
+            "status": "reported",
+            "source": "https://data.eastmoney.com/gzfx/",
+            "note": "2025-12-31 未复权收盘价"
+          },
+          "beta": {
+            "value": 1.2633,
+            "status": "derived",
+            "source": "https://quote.eastmoney.com/",
+            "note": "月度前复权收益率回归，60 个有效月（2021-01—2025-12），基准沪深300"
+          },
+          "rf": {
+            "value": 0.018473,
+            "status": "reported",
+            "source": "https://data.eastmoney.com/cjsj/zmgzsyl.html",
+            "note": "中国国债收益率:10年，2025-12-31"
+          },
+          "erp": {
+            "value": 0.055,
+            "status": "estimated",
+            "source": "课程演示假设",
+            "note": "课程演示暂设 5.5%，不冒充实际市场数据；如可获得历史风险溢价须替换"
+          },
+          "revenue_prev": {
+            "value": 4071.496,
+            "status": "reported",
+            "source": "东方财富公开接口 / 同期行情",
+            "note": null
+          }
+        },
+        "c": {
+          "ebit": 527.1307999999999,
+          "tax_op": 0.161347,
+          "tax_op_method": "normal",
+          "nopat": 442.0798268123999,
+          "ic0": 3013.3339999999994,
+          "ic1": 2920.9103,
+          "ic_avg": 2967.1221499999997,
+          "roic": 0.14899279654273753,
+          "re": 0.0879545,
+          "rd": 0.028767874708908587,
+          "wacc": 0.08144027317097503,
+          "wacc_e": 5937.1691,
+          "wacc_d": 674.81,
+          "wacc_t_shield": 0.161347,
+          "wacc_method": "capm+historical_rd_proxy",
+          "y": 6.75525233717625,
+          "eva": 200.43658838474917,
+          "g": 0.12109094544118437,
+          "rr": 0.25422017908127376,
+          "sgr": 0.05154236174144542,
+          "x": -6.954858369973896,
+          "roe_basis": "平均归母权益",
+          "roe": 0.19976486651312939,
+          "r": 0.0879545,
+          "margin": 0.09685138597511721,
+          "turn": 1.5383651461737093,
+          "nm": 0.09627613855248175,
+          "avg_assets": 6065.7181,
+          "at": 0.7525106219492792,
+          "lev": 2.7984850846177394,
+          "cfo": 533.4593,
+          "capex": 111.4189,
+          "fcf": 422.0404,
+          "dr": 0.6116500885023463,
+          "cr": 1.2134016262274536,
+          "cover": 23.83772661701329,
+          "cfo_np": 1.1982410231759966,
+          "cfo_np_base": "net_profit_total",
+          "cash": 852.4715,
+          "restricted_cash": null,
+          "short_debt": 497.2633,
+          "net_debt": -177.66150000000005,
+          "ar_days": 35.27016936708729,
+          "inv_days": 69.50860537231621,
+          "ar_turn": 10.348688609944794,
+          "inv_turn": 5.251148372851279,
+          "wc_days": 104.7787747394035
+        },
+        "missing": [],
+        "estimates": [
+          "资本化利息缺失，债务成本以费用化利息代理并标 B（3.2 节）"
+        ],
+        "notes": [],
+        "warnings": []
+      }
+    ]
+  },
+  "peers": [
+    {
+      "year": 2025,
+      "raw": {
+        "revenue": {
+          "value": 3023.4678,
+          "status": "reported",
+          "source": "东方财富公开接口 / 同期行情",
+          "note": null
+        },
+        "operating_profit": {
+          "value": 237.2549,
+          "status": "reported",
+          "source": "东方财富公开接口 / 同期行情",
+          "note": null
+        },
+        "interest_expensed": {
+          "value": 26.7948,
+          "status": "reported",
+          "source": "东方财富公开接口 / 同期行情",
+          "note": null
+        },
+        "nonop_net_income": {
+          "value": 16.2178,
+          "status": "reported",
+          "source": "东方财富公开接口 / 同期行情",
+          "note": null
+        },
+        "nonop_assets_0": {
+          "value": 426.2359,
+          "status": "reported",
+          "source": "东方财富公开接口 / 同期行情",
+          "note": null
+        },
+        "nonop_assets_1": {
+          "value": 436.2585,
+          "status": "reported",
+          "source": "东方财富公开接口 / 同期行情",
+          "note": null
+        },
+        "tax_expense": {
+          "value": 33.1565,
+          "status": "reported",
+          "source": "东方财富公开接口 / 同期行情",
+          "note": null
+        },
+        "profit_before_tax": {
+          "value": 234.7874,
+          "status": "reported",
+          "source": "东方财富公开接口 / 同期行情",
+          "note": null
+        },
+        "equity_total_0": {
+          "value": 1188.0172,
+          "status": "reported",
+          "source": "东方财富公开接口 / 同期行情",
+          "note": null
+        },
+        "equity_total_1": {
+          "value": 1259.77,
+          "status": "reported",
+          "source": "东方财富公开接口 / 同期行情",
+          "note": null
+        },
+        "debt_0": {
+          "value": 444.6038,
+          "status": "reported",
+          "source": "东方财富公开接口 / 同期行情",
+          "note": null
+        },
+        "debt_1": {
+          "value": 453.1698,
+          "status": "reported",
+          "source": "东方财富公开接口 / 同期行情",
+          "note": null
+        },
+        "equity_parent_0": {
+          "value": 1117.7887,
+          "status": "reported",
+          "source": "东方财富公开接口 / 同期行情",
+          "note": null
+        },
+        "equity_parent_1": {
+          "value": 1186.984,
+          "status": "reported",
+          "source": "东方财富公开接口 / 同期行情",
+          "note": null
+        },
+        "net_profit_parent": {
+          "value": 195.528,
+          "status": "reported",
+          "source": "东方财富公开接口 / 同期行情",
+          "note": null
+        },
+        "net_profit_total": {
+          "value": 201.6309,
+          "status": "reported",
+          "source": "东方财富公开接口 / 同期行情",
+          "note": null
+        },
+        "assets_0": {
+          "value": 2907.3636,
+          "status": "reported",
+          "source": "东方财富公开接口 / 同期行情",
+          "note": null
+        },
+        "assets_1": {
+          "value": 2957.9507,
+          "status": "reported",
+          "source": "东方财富公开接口 / 同期行情",
+          "note": null
+        },
+        "liabilities_0": {
+          "value": 1719.3464,
+          "status": "reported",
+          "source": "东方财富公开接口 / 同期行情",
+          "note": null
+        },
+        "liabilities_1": {
+          "value": 1698.1807,
+          "status": "reported",
+          "source": "东方财富公开接口 / 同期行情",
+          "note": null
+        },
+        "cfo": {
+          "value": 260.0294,
+          "status": "reported",
+          "source": "东方财富公开接口 / 同期行情",
+          "note": null
+        },
+        "capex": {
+          "value": 88.5156,
+          "status": "reported",
+          "source": "东方财富公开接口 / 同期行情",
+          "note": null
+        },
+        "current_assets": {
+          "value": 1528.3349,
+          "status": "reported",
+          "source": "东方财富公开接口 / 同期行情",
+          "note": null
+        },
+        "current_liabilities": {
+          "value": 1423.4628,
+          "status": "reported",
+          "source": "东方财富公开接口 / 同期行情",
+          "note": null
+        },
+        "cash": {
+          "value": 476.2166,
+          "status": "reported",
+          "source": "东方财富公开接口 / 同期行情",
+          "note": null
+        },
+        "short_debt": {
+          "value": 260.9968,
+          "status": "reported",
+          "source": "东方财富公开接口 / 同期行情",
+          "note": null
+        },
+        "receivables_0": {
+          "value": 386.747,
+          "status": "reported",
+          "source": "东方财富公开接口 / 同期行情",
+          "note": null
+        },
+        "receivables_1": {
+          "value": 335.4819,
+          "status": "reported",
+          "source": "东方财富公开接口 / 同期行情",
+          "note": null
+        },
+        "inventory_0": {
+          "value": 431.8986,
+          "status": "reported",
+          "source": "东方财富公开接口 / 同期行情",
+          "note": null
+        },
+        "inventory_1": {
+          "value": 468.4879,
+          "status": "reported",
+          "source": "东方财富公开接口 / 同期行情",
+          "note": null
+        },
+        "cost_of_sales": {
+          "value": 2217.3875,
+          "status": "reported",
+          "source": "东方财富公开接口 / 同期行情",
+          "note": null
+        },
+        "tax_op": {
+          "value": 0.141219,
+          "status": "reported",
+          "source": "东方财富公开接口 / 同期行情",
+          "note": null
+        },
+        "tax_shield": {
+          "value": 0.141219,
+          "status": "reported",
+          "source": "东方财富公开接口 / 同期行情",
+          "note": null
+        },
+        "dividends_fy": {
+          "value": 108.8547,
+          "status": "reported",
+          "source": "https://data.eastmoney.com/yjfp/",
+          "note": "归属财年现金分红：2025-12 实施分配 8.9151元/10股；2025-06 实施分配 2.692元/10股"
+        },
+        "market_equity": {
+          "value": 2446.6236,
+          "status": "reported",
+          "source": "https://data.eastmoney.com/gzfx/",
+          "note": "财年末最后交易日 2025-12-31 总市值"
+        },
+        "pb_market": {
+          "value": 2.06121022,
+          "status": "reported",
+          "source": "https://data.eastmoney.com/gzfx/",
+          "note": "2025-12-31 市净率（MRQ）"
+        },
+        "close_price": {
+          "value": 26.09,
+          "status": "reported",
+          "source": "https://data.eastmoney.com/gzfx/",
+          "note": "2025-12-31 未复权收盘价"
+        },
+        "beta": {
+          "value": 1.0039,
+          "status": "derived",
+          "source": "https://quote.eastmoney.com/",
+          "note": "月度前复权收益率回归，60 个有效月（2021-01—2025-12），基准沪深300"
+        },
+        "rf": {
+          "value": 0.018473,
+          "status": "reported",
+          "source": "https://data.eastmoney.com/cjsj/zmgzsyl.html",
+          "note": "中国国债收益率:10年，2025-12-31"
+        },
+        "erp": {
+          "value": 0.055,
+          "status": "estimated",
+          "source": "课程演示假设",
+          "note": "课程演示暂设 5.5%，不冒充实际市场数据；如可获得历史风险溢价须替换"
+        },
+        "revenue_prev": {
+          "value": 2860.1529,
+          "status": "reported",
+          "source": "东方财富公开接口 / 同期行情",
+          "note": null
+        }
+      },
+      "c": {
+        "ebit": 247.83189999999996,
+        "tax_op": 0.141219,
+        "tax_op_method": "normal",
+        "nopat": 212.83332691389998,
+        "ic0": 1206.3851,
+        "ic1": 1276.6813000000002,
+        "ic_avg": 1241.5332,
+        "roic": 0.17142781756774605,
+        "re": 0.0736875,
+        "rd": 0.05969166391170335,
+        "wacc": 0.07018292996184304,
+        "wacc_e": 2446.6236,
+        "wacc_d": 453.1698,
+        "wacc_t_shield": 0.141219,
+        "wacc_method": "capm+historical_rd_proxy",
+        "y": 10.124488760590301,
+        "eva": 125.69888929299711,
+        "g": 0.057100059231099065,
+        "rr": 0.443278200564625,
+        "sgr": 0.0775399679742692,
+        "x": 2.043990874317013,
+        "roe_basis": "平均归母权益",
+        "roe": 0.16967226312599068,
+        "r": 0.0736875,
+        "margin": 0.07039377992181692,
+        "turn": 2.4352693911044825,
+        "nm": 0.06467011158511428,
+        "avg_assets": 2932.65715,
+        "at": 1.0309653141690975,
+        "lev": 2.6236239013688363,
+        "cfo": 260.0294,
+        "capex": 88.5156,
+        "fcf": 171.5138,
+        "dr": 0.57410716818235,
+        "cr": 1.0736739309239414,
+        "cover": 9.249253586516787,
+        "cfo_np": 1.2896307064046235,
+        "cfo_np_base": "net_profit_total",
+        "cash": 476.2166,
+        "restricted_cash": null,
+        "short_debt": 260.9968,
+        "net_debt": -23.04680000000002,
+        "ar_days": 43.594568544768364,
+        "inv_days": 74.10546701918362,
+        "ar_turn": 8.372602647166293,
+        "inv_turn": 4.92541258670582,
+        "wc_days": 117.70003556395199
+      },
+      "missing": [],
+      "estimates": [
+        "资本化利息缺失，债务成本以费用化利息代理并标 B（3.2 节）"
+      ],
+      "notes": [],
+      "warnings": [],
+      "name": "海尔智家",
+      "code": "600690"
+    },
+    {
+      "year": 2025,
+      "raw": {
+        "revenue": {
+          "value": 1704.4706,
+          "status": "reported",
+          "source": "东方财富公开接口 / 同期行情",
+          "note": null
+        },
+        "operating_profit": {
+          "value": 346.8129,
+          "status": "reported",
+          "source": "东方财富公开接口 / 同期行情",
+          "note": null
+        },
+        "interest_expensed": {
+          "value": 19.6486,
+          "status": "reported",
+          "source": "东方财富公开接口 / 同期行情",
+          "note": null
+        },
+        "nonop_net_income": {
+          "value": 5.665,
+          "status": "reported",
+          "source": "东方财富公开接口 / 同期行情",
+          "note": null
+        },
+        "nonop_assets_0": {
+          "value": 154.1332,
+          "status": "reported",
+          "source": "东方财富公开接口 / 同期行情",
+          "note": null
+        },
+        "nonop_assets_1": {
+          "value": 308.0647,
+          "status": "reported",
+          "source": "东方财富公开接口 / 同期行情",
+          "note": null
+        },
+        "tax_expense": {
+          "value": 57.8191,
+          "status": "reported",
+          "source": "东方财富公开接口 / 同期行情",
+          "note": null
+        },
+        "profit_before_tax": {
+          "value": 346.4466,
+          "status": "reported",
+          "source": "东方财富公开接口 / 同期行情",
+          "note": null
+        },
+        "equity_total_0": {
+          "value": 1415.1369,
+          "status": "reported",
+          "source": "东方财富公开接口 / 同期行情",
+          "note": null
+        },
+        "equity_total_1": {
+          "value": 1497.9128,
+          "status": "reported",
+          "source": "东方财富公开接口 / 同期行情",
+          "note": null
+        },
+        "debt_0": {
+          "value": 735.2782,
+          "status": "reported",
+          "source": "东方财富公开接口 / 同期行情",
+          "note": null
+        },
+        "debt_1": {
+          "value": 854.1252,
+          "status": "reported",
+          "source": "东方财富公开接口 / 同期行情",
+          "note": null
+        },
+        "equity_parent_0": {
+          "value": 1374.169,
+          "status": "reported",
+          "source": "东方财富公开接口 / 同期行情",
+          "note": null
+        },
+        "equity_parent_1": {
+          "value": 1459.293,
+          "status": "reported",
+          "source": "东方财富公开接口 / 同期行情",
+          "note": null
+        },
+        "net_profit_parent": {
+          "value": 290.031,
+          "status": "reported",
+          "source": "东方财富公开接口 / 同期行情",
+          "note": null
+        },
+        "net_profit_total": {
+          "value": 288.6275,
+          "status": "reported",
+          "source": "东方财富公开接口 / 同期行情",
+          "note": null
+        },
+        "assets_0": {
+          "value": 3680.317,
+          "status": "reported",
+          "source": "东方财富公开接口 / 同期行情",
+          "note": null
+        },
+        "assets_1": {
+          "value": 3913.72,
+          "status": "reported",
+          "source": "东方财富公开接口 / 同期行情",
+          "note": null
+        },
+        "liabilities_0": {
+          "value": 2265.1801,
+          "status": "reported",
+          "source": "东方财富公开接口 / 同期行情",
+          "note": null
+        },
+        "liabilities_1": {
+          "value": 2415.8072,
+          "status": "reported",
+          "source": "东方财富公开接口 / 同期行情",
+          "note": null
+        },
+        "cfo": {
+          "value": 463.8311,
+          "status": "reported",
+          "source": "东方财富公开接口 / 同期行情",
+          "note": null
+        },
+        "capex": {
+          "value": 17.1731,
+          "status": "reported",
+          "source": "东方财富公开接口 / 同期行情",
+          "note": null
+        },
+        "current_assets": {
+          "value": 2509.4355,
+          "status": "reported",
+          "source": "东方财富公开接口 / 同期行情",
+          "note": null
+        },
+        "current_liabilities": {
+          "value": 2315.6983,
+          "status": "reported",
+          "source": "东方财富公开接口 / 同期行情",
+          "note": null
+        },
+        "cash": {
+          "value": 1105.5301,
+          "status": "reported",
+          "source": "东方财富公开接口 / 同期行情",
+          "note": null
+        },
+        "short_debt": {
+          "value": 816.2474,
+          "status": "reported",
+          "source": "东方财富公开接口 / 同期行情",
+          "note": null
+        },
+        "receivables_0": {
+          "value": 168.3189,
+          "status": "reported",
+          "source": "东方财富公开接口 / 同期行情",
+          "note": null
+        },
+        "receivables_1": {
+          "value": 159.8806,
+          "status": "reported",
+          "source": "东方财富公开接口 / 同期行情",
+          "note": null
+        },
+        "inventory_0": {
+          "value": 279.1091,
+          "status": "reported",
+          "source": "东方财富公开接口 / 同期行情",
+          "note": null
+        },
+        "inventory_1": {
+          "value": 281.8346,
+          "status": "reported",
+          "source": "东方财富公开接口 / 同期行情",
+          "note": null
+        },
+        "cost_of_sales": {
+          "value": 1196.4135,
+          "status": "reported",
+          "source": "东方财富公开接口 / 同期行情",
+          "note": null
+        },
+        "tax_op": {
+          "value": 0.166892,
+          "status": "reported",
+          "source": "东方财富公开接口 / 同期行情",
+          "note": null
+        },
+        "tax_shield": {
+          "value": 0.166892,
+          "status": "reported",
+          "source": "东方财富公开接口 / 同期行情",
+          "note": null
+        },
+        "dividends_fy": {
+          "value": 168.0422,
+          "status": "reported",
+          "source": "https://data.eastmoney.com/yjfp/",
+          "note": "归属财年现金分红：2025-12 实施分配 20元/10股；2025-09 实施分配 10元/10股"
+        },
+        "market_equity": {
+          "value": 2252.8854,
+          "status": "reported",
+          "source": "https://data.eastmoney.com/gzfx/",
+          "note": "财年末最后交易日 2025-12-31 总市值"
+        },
+        "pb_market": {
+          "value": 1.5438198,
+          "status": "reported",
+          "source": "https://data.eastmoney.com/gzfx/",
+          "note": "2025-12-31 市净率（MRQ）"
+        },
+        "close_price": {
+          "value": 40.22,
+          "status": "reported",
+          "source": "https://data.eastmoney.com/gzfx/",
+          "note": "2025-12-31 未复权收盘价"
+        },
+        "beta": {
+          "value": 0.885,
+          "status": "derived",
+          "source": "https://quote.eastmoney.com/",
+          "note": "月度前复权收益率回归，60 个有效月（2021-01—2025-12），基准沪深300"
+        },
+        "rf": {
+          "value": 0.018473,
+          "status": "reported",
+          "source": "https://data.eastmoney.com/cjsj/zmgzsyl.html",
+          "note": "中国国债收益率:10年，2025-12-31"
+        },
+        "erp": {
+          "value": 0.055,
+          "status": "estimated",
+          "source": "课程演示假设",
+          "note": "课程演示暂设 5.5%，不冒充实际市场数据；如可获得历史风险溢价须替换"
+        },
+        "revenue_prev": {
+          "value": 1891.6365,
+          "status": "reported",
+          "source": "东方财富公开接口 / 同期行情",
+          "note": null
+        }
+      },
+      "c": {
+        "ebit": 360.7965,
+        "tax_op": 0.166892,
+        "tax_op_method": "normal",
+        "nopat": 300.582450522,
+        "ic0": 1996.2819000000002,
+        "ic1": 2043.9733,
+        "ic_avg": 2020.1276000000003,
+        "roic": 0.14879379427418346,
+        "re": 0.067148,
+        "rd": 0.024724497254756093,
+        "wacc": 0.05435133385988653,
+        "wacc_e": 2252.8854,
+        "wacc_d": 854.1252,
+        "wacc_t_shield": 0.166892,
+        "wacc_method": "capm+historical_rd_proxy",
+        "y": 9.444246041429693,
+        "eva": 190.78582089482865,
+        "g": -0.09894390386313645,
+        "rr": 0.4206060731439053,
+        "sgr": 0.08877277831183791,
+        "x": 18.771668217497435,
+        "roe_basis": "平均归母权益",
+        "roe": 0.204718468078979,
+        "r": 0.067148,
+        "margin": 0.17634944863349358,
+        "turn": 0.8437440288425344,
+        "nm": 0.1701589924754349,
+        "avg_assets": 3797.0185,
+        "at": 0.4488971017655037,
+        "lev": 2.763137940093249,
+        "cfo": 463.8311,
+        "capex": 17.1731,
+        "fcf": 446.658,
+        "dr": 0.6172662326380017,
+        "cr": 1.0836625392867456,
+        "cover": 18.36245330456114,
+        "cfo_np": 1.6070232392963248,
+        "cfo_np_base": "net_profit_total",
+        "cash": 1105.5301,
+        "restricted_cash": null,
+        "short_debt": 816.2474,
+        "net_debt": -251.4049,
+        "ar_days": 35.14076966185278,
+        "inv_days": 85.565922860282,
+        "ar_turn": 10.38679583606922,
+        "inv_turn": 4.265716862494401,
+        "wc_days": 120.70669252213477
+      },
+      "missing": [],
+      "estimates": [
+        "资本化利息缺失，债务成本以费用化利息代理并标 B（3.2 节）"
+      ],
+      "notes": [],
+      "warnings": [],
+      "name": "格力电器",
+      "code": "000651"
+    },
+    {
+      "year": 2025,
+      "raw": {
+        "revenue": {
+          "value": 879.2849,
+          "status": "reported",
+          "source": "东方财富公开接口 / 同期行情",
+          "note": null
+        },
+        "operating_profit": {
+          "value": 52.8025,
+          "status": "reported",
+          "source": "东方财富公开接口 / 同期行情",
+          "note": null
+        },
+        "interest_expensed": {
+          "value": 1.9309,
+          "status": "reported",
+          "source": "东方财富公开接口 / 同期行情",
+          "note": null
+        },
+        "nonop_net_income": {
+          "value": 12.6293,
+          "status": "reported",
+          "source": "东方财富公开接口 / 同期行情",
+          "note": null
+        },
+        "nonop_assets_0": {
+          "value": 18.2863,
+          "status": "reported",
+          "source": "东方财富公开接口 / 同期行情",
+          "note": null
+        },
+        "nonop_assets_1": {
+          "value": 20.6741,
+          "status": "reported",
+          "source": "东方财富公开接口 / 同期行情",
+          "note": null
+        },
+        "tax_expense": {
+          "value": 7.1483,
+          "status": "reported",
+          "source": "东方财富公开接口 / 同期行情",
+          "note": null
+        },
+        "profit_before_tax": {
+          "value": 54.4864,
+          "status": "reported",
+          "source": "东方财富公开接口 / 同期行情",
+          "note": null
+        },
+        "equity_total_0": {
+          "value": 193.7452,
+          "status": "reported",
+          "source": "东方财富公开接口 / 同期行情",
+          "note": null
+        },
+        "equity_total_1": {
+          "value": 215.205,
+          "status": "reported",
+          "source": "东方财富公开接口 / 同期行情",
+          "note": null
+        },
+        "debt_0": {
+          "value": 30.2149,
+          "status": "reported",
+          "source": "东方财富公开接口 / 同期行情",
+          "note": null
+        },
+        "debt_1": {
+          "value": 39.4622,
+          "status": "reported",
+          "source": "东方财富公开接口 / 同期行情",
+          "note": null
+        },
+        "equity_parent_0": {
+          "value": 154.5563,
+          "status": "reported",
+          "source": "东方财富公开接口 / 同期行情",
+          "note": null
+        },
+        "equity_parent_1": {
+          "value": 174.6901,
+          "status": "reported",
+          "source": "东方财富公开接口 / 同期行情",
+          "note": null
+        },
+        "net_profit_parent": {
+          "value": 31.8657,
+          "status": "reported",
+          "source": "东方财富公开接口 / 同期行情",
+          "note": null
+        },
+        "net_profit_total": {
+          "value": 47.3381,
+          "status": "reported",
+          "source": "东方财富公开接口 / 同期行情",
+          "note": null
+        },
+        "assets_0": {
+          "value": 697.0194,
+          "status": "reported",
+          "source": "东方财富公开接口 / 同期行情",
+          "note": null
+        },
+        "assets_1": {
+          "value": 699.8424,
+          "status": "reported",
+          "source": "东方财富公开接口 / 同期行情",
+          "note": null
+        },
+        "liabilities_0": {
+          "value": 503.2742,
+          "status": "reported",
+          "source": "东方财富公开接口 / 同期行情",
+          "note": null
+        },
+        "liabilities_1": {
+          "value": 484.6374,
+          "status": "reported",
+          "source": "东方财富公开接口 / 同期行情",
+          "note": null
+        },
+        "cfo": {
+          "value": 57.9603,
+          "status": "reported",
+          "source": "东方财富公开接口 / 同期行情",
+          "note": null
+        },
+        "capex": {
+          "value": 21.141,
+          "status": "reported",
+          "source": "东方财富公开接口 / 同期行情",
+          "note": null
+        },
+        "current_assets": {
+          "value": 524.8917,
+          "status": "reported",
+          "source": "东方财富公开接口 / 同期行情",
+          "note": null
+        },
+        "current_liabilities": {
+          "value": 464.5491,
+          "status": "reported",
+          "source": "东方财富公开接口 / 同期行情",
+          "note": null
+        },
+        "cash": {
+          "value": 34.9641,
+          "status": "reported",
+          "source": "东方财富公开接口 / 同期行情",
+          "note": null
+        },
+        "short_debt": {
+          "value": 37.117,
+          "status": "reported",
+          "source": "东方财富公开接口 / 同期行情",
+          "note": null
+        },
+        "receivables_0": {
+          "value": 109.3962,
+          "status": "reported",
+          "source": "东方财富公开接口 / 同期行情",
+          "note": null
+        },
+        "receivables_1": {
+          "value": 95.2306,
+          "status": "reported",
+          "source": "东方财富公开接口 / 同期行情",
+          "note": null
+        },
+        "inventory_0": {
+          "value": 75.6693,
+          "status": "reported",
+          "source": "东方财富公开接口 / 同期行情",
+          "note": null
+        },
+        "inventory_1": {
+          "value": 68.6233,
+          "status": "reported",
+          "source": "东方财富公开接口 / 同期行情",
+          "note": null
+        },
+        "cost_of_sales": {
+          "value": 691.9077,
+          "status": "reported",
+          "source": "东方财富公开接口 / 同期行情",
+          "note": null
+        },
+        "tax_op": {
+          "value": 0.131194,
+          "status": "reported",
+          "source": "东方财富公开接口 / 同期行情",
+          "note": null
+        },
+        "tax_shield": {
+          "value": 0.131194,
+          "status": "reported",
+          "source": "东方财富公开接口 / 同期行情",
+          "note": null
+        },
+        "dividends_fy": {
+          "value": 17.5185,
+          "status": "reported",
+          "source": "https://data.eastmoney.com/yjfp/",
+          "note": "归属财年现金分红：2025-12 实施分配 12.65元/10股"
+        },
+        "market_equity": {
+          "value": 343.5841,
+          "status": "reported",
+          "source": "https://data.eastmoney.com/gzfx/",
+          "note": "财年末最后交易日 2025-12-31 总市值"
+        },
+        "pb_market": {
+          "value": 1.96682093,
+          "status": "reported",
+          "source": "https://data.eastmoney.com/gzfx/",
+          "note": "2025-12-31 市净率（MRQ）"
+        },
+        "close_price": {
+          "value": 24.81,
+          "status": "reported",
+          "source": "https://data.eastmoney.com/gzfx/",
+          "note": "2025-12-31 未复权收盘价"
+        },
+        "beta": {
+          "value": 1.693,
+          "status": "derived",
+          "source": "https://quote.eastmoney.com/",
+          "note": "月度前复权收益率回归，60 个有效月（2021-01—2025-12），基准沪深300"
+        },
+        "rf": {
+          "value": 0.018473,
+          "status": "reported",
+          "source": "https://data.eastmoney.com/cjsj/zmgzsyl.html",
+          "note": "中国国债收益率:10年，2025-12-31"
+        },
+        "erp": {
+          "value": 0.055,
+          "status": "estimated",
+          "source": "课程演示假设",
+          "note": "课程演示暂设 5.5%，不冒充实际市场数据；如可获得历史风险溢价须替换"
+        },
+        "revenue_prev": {
+          "value": 927.4561,
+          "status": "reported",
+          "source": "东方财富公开接口 / 同期行情",
+          "note": null
+        }
+      },
+      "c": {
+        "ebit": 42.1041,
+        "tax_op": 0.131194,
+        "tax_op_method": "normal",
+        "nopat": 36.5802947046,
+        "ic0": 205.6738,
+        "ic1": 233.9931,
+        "ic_avg": 219.83345,
+        "roic": 0.166400039232428,
+        "re": 0.111588,
+        "rd": 0.05542423550922757,
+        "wacc": 0.10505278931272653,
+        "wacc_e": 343.5841,
+        "wacc_d": 39.4622,
+        "wacc_t_shield": 0.131194,
+        "wacc_method": "capm+historical_rd_proxy",
+        "y": 6.134724991970146,
+        "eva": 13.486177597860198,
+        "g": -0.05193906212919408,
+        "rr": 0.45023959931838936,
+        "sgr": 0.09282830916630382,
+        "x": 14.476737129549788,
+        "roe_basis": "平均归母权益",
+        "roe": 0.1935674923097109,
+        "r": 0.111588,
+        "margin": 0.04160232332501104,
+        "turn": 3.9997775588746842,
+        "nm": 0.03624047222919443,
+        "avg_assets": 698.4309000000001,
+        "at": 1.25894329703912,
+        "lev": 4.5189416413307,
+        "cfo": 57.9603,
+        "capex": 21.141,
+        "fcf": 36.8193,
+        "dr": 0.6924950531719714,
+        "cr": 1.1298949884952958,
+        "cover": 21.805427520845203,
+        "cfo_np": 1.2243900790272528,
+        "cfo_np_base": "net_profit_total",
+        "cash": 34.9641,
+        "restricted_cash": null,
+        "short_debt": 37.117,
+        "net_debt": 4.498100000000001,
+        "ar_days": 42.47132072892415,
+        "inv_days": 38.05912190310933,
+        "ar_turn": 8.594034603483024,
+        "inv_turn": 9.590342124266941,
+        "wc_days": 80.53044263203347
+      },
+      "missing": [],
+      "estimates": [
+        "资本化利息缺失，债务成本以费用化利息代理并标 B（3.2 节）"
+      ],
+      "notes": [],
+      "warnings": [],
+      "name": "海信家电",
+      "code": "000921"
+    }
+  ],
+  "peer_stats": {
+    "n": 3,
+    "roic": 0.166400039232428,
+    "wacc": 0.07018292996184304,
+    "y": 9.444246041429693,
+    "x": 14.476737129549788,
+    "sgr": 0.08877277831183791,
+    "g": -0.05193906212919408,
+    "margin": 0.07039377992181692,
+    "turn": 2.4352693911044825,
+    "nm": 0.06467011158511428,
+    "at": 1.0309653141690975,
+    "lev": 2.763137940093249,
+    "rr": 0.443278200564625
+  },
+  "quadrant": {
+    "x_pp": -6.954858369973896,
+    "y_pp": 6.75525233717625,
+    "quadrant": "UL",
+    "label": "增值型现金短缺",
+    "focus": "要钱",
+    "desc": "当期资本回报覆盖资本成本，但实际增长超出可持续增长能力",
+    "strategy": "先提高经营效率、释放营运资金和合理留存，再评估债务或权益融资",
+    "boundary": [],
+    "critical": [],
+    "complete": true,
+    "notes": []
+  },
+  "attribution": [
+    {
+      "from_year": 2023,
+      "to_year": 2024,
+      "eva0": 130.0068572575468,
+      "eva1": 145.63727819564454,
+      "roic_contrib": -55.53908014656259,
+      "wacc_contrib": 41.14309010996899,
+      "scale_contrib": 30.02641097469132
+    },
+    {
+      "from_year": 2024,
+      "to_year": 2025,
+      "eva0": 145.63727819564454,
+      "eva1": 200.43658838474917,
+      "roic_contrib": 12.087459557235551,
+      "wacc_contrib": 21.266761667316082,
+      "scale_contrib": 21.445088964552983
+    }
+  ],
+  "triggers": [
+    {
+      "evidence": "Y=+6.76pp、X=-6.95pp，经营资金压力待现金流验证",
+      "direction": "先改善内部资金，再评估融资",
+      "limit": "X 不直接等于现金缺口"
+    },
+    {
+      "evidence": "存货周转率连续下降",
+      "direction": "核查库存与采购安排",
+      "limit": "排除季节性、战略备货及业务结构变化"
+    },
+    {
+      "evidence": "资产负债率 61.2%",
+      "direction": "谨慎增加债务，评估替代资金",
+      "limit": "不凭单一指标认定融资空间"
+    }
+  ],
+  "assumptions": [
+    "非经营资产按金融资产与长期股权投资识别，并成对剔除对应投资收益与公允价值变动收益；货币资金及其利息收入不剔除（简化口径，数据质量 B 级）",
+    "有息负债=短期借款+一年内到期非流动负债+长期借款+应付债券+租赁负债+应付短期债券",
+    "金额由元换算为亿元，保留 4 位小数；经营税率按所得税费用/利润总额代理（合理区间内）",
+    "同业按设计方案 6.2 自动筛选：行业板块（白色家电）→ 核验 11 家营收 → 优先保留目标企业 0.3—3.0 倍区间 → 按对数距离排序，取前 3 家（海尔智家, 格力电器, 海信家电）。营收倍数为 海尔智家 0.66、格力电器 0.37、海信家电 0.19。严格区间内不足 3 家，已放宽至 0.15—6 倍补足，放宽纳入：海信家电（0.19 倍）；解释与披露见报告同业章节。"
+  ],
+  "sources": [
+    {
+      "name": "2023 年年度报告（合并报表）",
+      "url": "https://www.cninfo.com.cn/",
+      "date": "2024-03-28",
+      "note": "资产负债表、利润表、现金流量表；经东方财富公开接口提取"
+    },
+    {
+      "name": "财年末估值",
+      "url": "https://data.eastmoney.com/gzfx/",
+      "date": "2023-12-29",
+      "note": "总市值、市净率、总股本"
+    },
+    {
+      "name": "现金分红",
+      "url": "https://data.eastmoney.com/yjfp/",
+      "date": "2023",
+      "note": "归属财年现金分红：2023-12 实施分配 30元/10股"
+    },
+    {
+      "name": "中国国债收益率:10年",
+      "url": "https://data.eastmoney.com/cjsj/zmgzsyl.html",
+      "date": "2023-12-31",
+      "note": "无风险利率 Rf"
+    },
+    {
+      "name": "沪深300 月度行情",
+      "url": "https://quote.eastmoney.com/zs000300.html",
+      "date": "2023",
+      "note": "β 回归基准"
+    },
+    {
+      "name": "2024 年年度报告（合并报表）",
+      "url": "https://www.cninfo.com.cn/",
+      "date": "2025-03-29",
+      "note": "资产负债表、利润表、现金流量表；经东方财富公开接口提取"
+    },
+    {
+      "name": "财年末估值",
+      "url": "https://data.eastmoney.com/gzfx/",
+      "date": "2024-12-31",
+      "note": "总市值、市净率、总股本"
+    },
+    {
+      "name": "现金分红",
+      "url": "https://data.eastmoney.com/yjfp/",
+      "date": "2024",
+      "note": "归属财年现金分红：2024-12 实施分配 35元/10股"
+    },
+    {
+      "name": "中国国债收益率:10年",
+      "url": "https://data.eastmoney.com/cjsj/zmgzsyl.html",
+      "date": "2024-12-31",
+      "note": "无风险利率 Rf"
+    },
+    {
+      "name": "沪深300 月度行情",
+      "url": "https://quote.eastmoney.com/zs000300.html",
+      "date": "2024",
+      "note": "β 回归基准"
+    },
+    {
+      "name": "2025 年年度报告（合并报表）",
+      "url": "https://www.cninfo.com.cn/",
+      "date": "2026-03-31",
+      "note": "资产负债表、利润表、现金流量表；经东方财富公开接口提取"
+    },
+    {
+      "name": "财年末估值",
+      "url": "https://data.eastmoney.com/gzfx/",
+      "date": "2025-12-31",
+      "note": "总市值、市净率、总股本"
+    },
+    {
+      "name": "现金分红",
+      "url": "https://data.eastmoney.com/yjfp/",
+      "date": "2025",
+      "note": "归属财年现金分红：2025-12 实施分配 38元/10股；2025-06 实施分配 5元/10股"
+    },
+    {
+      "name": "中国国债收益率:10年",
+      "url": "https://data.eastmoney.com/cjsj/zmgzsyl.html",
+      "date": "2025-12-31",
+      "note": "无风险利率 Rf"
+    },
+    {
+      "name": "沪深300 月度行情",
+      "url": "https://quote.eastmoney.com/zs000300.html",
+      "date": "2025",
+      "note": "β 回归基准"
+    },
+    {
+      "name": "2025 年年度报告（合并报表）",
+      "url": "https://www.cninfo.com.cn/",
+      "date": "2026-03-27",
+      "note": "资产负债表、利润表、现金流量表；经东方财富公开接口提取"
+    },
+    {
+      "name": "财年末估值",
+      "url": "https://data.eastmoney.com/gzfx/",
+      "date": "2025-12-31",
+      "note": "总市值、市净率、总股本"
+    },
+    {
+      "name": "现金分红",
+      "url": "https://data.eastmoney.com/yjfp/",
+      "date": "2025",
+      "note": "归属财年现金分红：2025-12 实施分配 8.9151元/10股；2025-06 实施分配 2.692元/10股"
+    },
+    {
+      "name": "中国国债收益率:10年",
+      "url": "https://data.eastmoney.com/cjsj/zmgzsyl.html",
+      "date": "2025-12-31",
+      "note": "无风险利率 Rf"
+    },
+    {
+      "name": "沪深300 月度行情",
+      "url": "https://quote.eastmoney.com/zs000300.html",
+      "date": "2025",
+      "note": "β 回归基准"
+    },
+    {
+      "name": "2025 年年度报告（合并报表）",
+      "url": "https://www.cninfo.com.cn/",
+      "date": "2026-04-29",
+      "note": "资产负债表、利润表、现金流量表；经东方财富公开接口提取"
+    },
+    {
+      "name": "财年末估值",
+      "url": "https://data.eastmoney.com/gzfx/",
+      "date": "2025-12-31",
+      "note": "总市值、市净率、总股本"
+    },
+    {
+      "name": "现金分红",
+      "url": "https://data.eastmoney.com/yjfp/",
+      "date": "2025",
+      "note": "归属财年现金分红：2025-12 实施分配 20元/10股；2025-09 实施分配 10元/10股"
+    },
+    {
+      "name": "中国国债收益率:10年",
+      "url": "https://data.eastmoney.com/cjsj/zmgzsyl.html",
+      "date": "2025-12-31",
+      "note": "无风险利率 Rf"
+    },
+    {
+      "name": "沪深300 月度行情",
+      "url": "https://quote.eastmoney.com/zs000300.html",
+      "date": "2025",
+      "note": "β 回归基准"
+    },
+    {
+      "name": "2025 年年度报告（合并报表）",
+      "url": "https://www.cninfo.com.cn/",
+      "date": "2026-03-31",
+      "note": "资产负债表、利润表、现金流量表；经东方财富公开接口提取"
+    },
+    {
+      "name": "财年末估值",
+      "url": "https://data.eastmoney.com/gzfx/",
+      "date": "2025-12-31",
+      "note": "总市值、市净率、总股本"
+    },
+    {
+      "name": "现金分红",
+      "url": "https://data.eastmoney.com/yjfp/",
+      "date": "2025",
+      "note": "归属财年现金分红：2025-12 实施分配 12.65元/10股"
+    },
+    {
+      "name": "中国国债收益率:10年",
+      "url": "https://data.eastmoney.com/cjsj/zmgzsyl.html",
+      "date": "2025-12-31",
+      "note": "无风险利率 Rf"
+    },
+    {
+      "name": "沪深300 月度行情",
+      "url": "https://quote.eastmoney.com/zs000300.html",
+      "date": "2025",
+      "note": "β 回归基准"
+    }
+  ],
+  "image": null,
+  "analysis": null
+}

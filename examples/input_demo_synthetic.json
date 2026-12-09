@@ -1,0 +1,51 @@
+{
+  "status": "synthetic",
+  "meta": {
+    "company": "示例制造企业（虚构算例）",
+    "code": "N/A",
+    "industry": "工业设备制造",
+    "fiscal_year": 2025,
+    "amount_unit": "亿元"
+  },
+  "years": [
+    {
+      "year": 2025,
+      "raw": {
+        "revenue": 65.0,
+        "revenue_prev": 50.0,
+        "operating_profit": 8.0,
+        "interest_expensed": 0.5,
+        "nonop_net_income": 0.0,
+        "tax_expense": 1.2,
+        "profit_before_tax": 8.0,
+        "tax_op": 0.15,
+        "tax_shield": 0.15,
+        "equity_total_0": 26.0,
+        "equity_total_1": 30.0,
+        "debt_0": 10.0,
+        "debt_1": 10.0,
+        "nonop_assets_0": 3.0,
+        "nonop_assets_1": 5.0,
+        "equity_parent_0": 26.0,
+        "net_profit_parent": 6.8,
+        "dividends_fy": 2.8,
+        "market_equity": 100.0,
+        "beta": 1.1,
+        "rf": 0.025,
+        "erp": 0.055,
+        "interest_capitalized": 0.0,
+        "assets_0": 51.0,
+        "assets_1": 60.0,
+        "liabilities_1": 30.0,
+        "cfo": 5.4,
+        "capex": 7.1
+      }
+    }
+  ],
+  "peers": [],
+  "assumptions": [
+    "可扣除非经营现金均为已识别的无息闲置资金，对应收益为零",
+    "非经营净收益及资本化利息为零，无少数股东权益、受限资金或其他特殊事项",
+    "经营与税盾税率均为 15%，数值与市场参数均为课程假设"
+  ]
+}
