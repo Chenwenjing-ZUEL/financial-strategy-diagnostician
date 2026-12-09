@@ -1,4 +1,4 @@
-<img width="605" height="484" alt="image" src="https://github.com/user-attachments/assets/205d75db-414d-43fb-a7e2-97687693fd0b" /><div align="center">
+<div align="center">
 
 # Financial Strategy Diagnostician
 
