@@ -1,76 +1,416 @@
-# 财务战略诊断官 · 使用说明（给使用者）
+<div align="center">
 
-> 版本 V4.4 · P1 完整课程版 | 本文件随 Skill 一起分发（V4.4：一键取数 + 严格按方案单一口径）
+# Financial Strategy Diagnostician
 
-## 这是什么
+### 财务战略诊断官
 
-输入一家 A 股上市公司名称/代码，自动完成：数据校验 → 财务战略矩阵计算（ROIC−WACC × SGR−g）
-→ 历史迁移 → 同业对标 → 决策建议 → 生成一份可离线打开的单文件 HTML 诊断报告。
+**From Financial Data to Strategic Decisions**
 
-## 文档索引
+基于 AI Agent 与经典财务战略矩阵的上市公司智能财务诊断工具
 
-| 文件 | 用途 |
-|---|---|
-| `README_使用者说明.md` | 本文件：怎么装、怎么用、数据从哪来 |
-| `docs/分析新企业操作卡.md` | 换一家公司时的标准动作（一句话版 + 命令行版） |
-| `docs/修改报告_V4.4.md` | 对照《Skill详细设计方案V4.3》的逐条验收、本轮修改清单与客观限制 |
+![Version](https://img.shields.io/badge/Version-4.4.0-176F72?style=flat-square)
+![Python](https://img.shields.io/badge/Python-3.x-3776AB?style=flat-square&logo=python&logoColor=white)
+![License](https://img.shields.io/badge/License-MIT-A98B56?style=flat-square)
+![Agent Skills](https://img.shields.io/badge/Agent-Skills-14283B?style=flat-square)
+![Market](https://img.shields.io/badge/Market-A--Share-C0392B?style=flat-square)
 
-## 安装（二选一）
+[项目介绍](#项目介绍) · [核心功能](#核心功能) · [技术架构](#技术架构) · [快速开始](#快速开始) · [真实案例](#真实案例) · [质量保障](#质量保障)
 
-**方式 A：DeepSeek Harness（或其他支持 SKILL.md 的 AI 工具）**
-1. 把整个 `财务战略诊断官` 文件夹复制到你的技能目录：
-   - DSH：`<你的工作区>\.dsh\skills\财务战略诊断官\`
-   - 其他支持 Agent Skills 的工具：放入其 skills 目录（SKILL.md 为通用约定格式）
-2. 对 AI 说："帮我做 XX 公司的财务战略诊断"，AI 会自动加载本 Skill 并按 V4.4 规则执行。
+</div>
 
-**方式 B：纯手动（不需要 AI 也能出报告）**
+---
+
+## 项目介绍
+
+**财务战略诊断官（Financial Strategy Diagnostician）** 是一个融合人工智能、公司财务理论与自动化数据分析的开源 Agent Skill。
+
+项目以经典财务战略矩阵为核心，将传统财务分析中的数据收集、指标计算、价值创造评价、增长资金余缺诊断及战略决策建议整合为一套标准化、可复用、可追溯的分析工作流。
+
+使用者只需输入一家非金融类 A 股上市公司的名称或证券代码，即可通过支持该 Skill 的 AI 工具完成财务诊断，并生成一份可离线交互的专业 HTML 报告。
+
+> 让 AI 负责理解与解释，让 Python 负责计算与验证，让每一个财务结论都能够追溯至数据与公式。
+
+## 核心功能
+
+| 功能模块 | 核心能力 |
+| :--- | :--- |
+| Automated Data Collection | 自动获取上市公司公开财报、行情、分红及估值数据 |
+| Financial Strategy Matrix | 基于 ROIC、WACC、SGR 与实际增长率完成战略定位 |
+| Historical Analysis | 支持近 3—5 年历史迁移分析与关键转折识别 |
+| Peer Benchmarking | 自动筛选可比企业，支持自定义同业名单 |
+| Financial Diagnostics | 价值创造、增长能力、现金流、偿债与营运资金诊断 |
+| AI-driven Recommendations | 基于量化证据生成财务战略建议 |
+| Data Quality Control | A—D 级数据质量评价、勾稽校验与异常降级 |
+| Interactive Reporting | 生成包含 10 个分析区块的单文件交互式 HTML 报告 |
+
+### 设计特点
+
+- **确定性计算**：核心财务指标由 Python 脚本计算，而非由大语言模型直接生成。
+- **人机分工**：计算程序负责数据与公式，AI 负责解释、归因和决策建议。
+- **证据可追溯**：记录数据来源、计算口径、估算参数及质量状态。
+- **低部署成本**：核心脚本仅依赖 Python 3 标准库，无需安装第三方 Python 包。
+- **离线报告**：HTML 内嵌样式、图表及结构化数据，无需部署服务器即可查看。
+- **异常降级机制**：缺失数据不填零，不强行计算，不输出缺乏证据的战略结论。
+
+---
+
+## 技术架构
+
+```mermaid
+flowchart TD
+    A["USER INPUT<br/>企业名称 / 证券代码"] --> B["AI AGENT<br/>企业识别与任务规划"]
+
+    B --> C["DATA COLLECTION<br/>公开财报与行情数据"]
+    C --> D["DATA VALIDATION<br/>标准化与勾稽校验"]
+    D --> E["CALCULATION ENGINE<br/>确定性财务指标计算"]
+
+    E --> F["STRATEGY MATRIX<br/>财务战略矩阵"]
+    E --> G["HISTORICAL ANALYSIS<br/>历史迁移分析"]
+    E --> H["PEER BENCHMARKING<br/>同业对标分析"]
+
+    F --> I["AI DIAGNOSIS<br/>证据驱动的战略诊断"]
+    G --> I
+    H --> I
+
+    I --> J["REPORT ENGINE<br/>HTML 报告生成"]
+    J --> K["INTERACTIVE REPORT<br/>交互式财务战略诊断报告"]
+
+    classDef navy fill:#14283B,color:#FFFFFF,stroke:#14283B
+    classDef teal fill:#176F72,color:#FFFFFF,stroke:#176F72
+    classDef gold fill:#A98B56,color:#FFFFFF,stroke:#A98B56
+    classDef light fill:#F5F4F0,color:#14283B,stroke:#A98B56
+
+    class A,B navy
+    class C,D,E teal
+    class F,G,H light
+    class I,J navy
+    class K gold
+```
+
+### 系统分层
+
+| 系统层级 | 实现文件 | 职责 |
+| :--- | :--- | :--- |
+| Agent Instruction | `SKILL.md` | 任务触发、流程调度、异常处理与输出约束 |
+| Data Layer | `eastmoney_api.py` | 公开数据采集、缓存、重试与来源记录 |
+| Validation Layer | `fetch_data.py` | 字段标准化、数据骨架与勾稽校验 |
+| Calculation Layer | `calculate.py` | 财务指标计算、象限判定与质量分级 |
+| Knowledge Layer | `financial_rules.md` | 财务公式、分析规则与模型边界 |
+| Presentation Layer | `build_report.py` | 报告构建、图表渲染与数据展示 |
+| Testing Layer | `run_tests.py` | 自动化测试与异常场景验证 |
+
+---
+
+## 财务战略矩阵
+
+Financial Strategy Matrix 是本项目唯一的核心战略定位模型。
+
+横轴衡量企业的增长资金余缺，纵轴衡量企业的价值创造能力。
+
+| 分析维度 | 计算公式 | 财务含义 |
+| :--- | :--- | :--- |
+| 价值创造维度 Y | ROIC − WACC | 投入资本回报率与加权平均资本成本之差 |
+| 增长资金维度 X | SGR − g | 可持续增长率与实际销售增长率之差 |
+
+### 四象限战略定位
+
+| 价值创造 / 增长资金 | X < 0：增长资金压力 | X > 0：增长资金剩余 |
+| :---: | :---: | :---: |
+| **Y > 0：价值创造** | 增值型现金短缺<br/>要钱 | 增值型现金剩余<br/>花钱或分钱 |
+| **Y < 0：价值减损** | 减损型现金短缺<br/>重组或出售 | 减损型现金剩余<br/>省钱、分钱 |
+
+矩阵以未舍入数值判定象限，并设置 ±0.5 个百分点的临界提示区间。
+
+需要注意，增长资金缺口不等同于现实现金短缺，价值创造也不意味着企业应当盲目扩张。所有战略判断均需结合现金流、偿债能力与企业实际经营情况进行交叉验证。
+
+---
+
+## 真实案例
+
+### Case Study — 美的集团（000333）
+
+**分析财年：2025 年**
+
+以下数据来自 V4.4 项目验收报告中的真实企业回归案例。
+
+| 核心指标 | 诊断结果 |
+| :--- | ---: |
+| 营业收入 | 4,564.52 亿元 |
+| 归母净利润 | 439.45 亿元 |
+| 投入资本回报率 ROIC | 14.90% |
+| 加权平均资本成本 WACC | 8.14% |
+| 可持续增长率 SGR | 5.15% |
+| 实际销售增长率 g | 12.11% |
+| 价值创造差额 Y | +6.76 pp |
+| 增长资金差额 X | −6.95 pp |
+| 经济增加值 EVA | 200.44 亿元 |
+| 数据质量等级 | B |
+
+**战略矩阵定位：增值型现金短缺**
+
+美的集团在该分析口径下具有正向价值创造能力，但实际销售增长率高于可持续增长率。项目进一步结合经营活动现金流、资本开支、分红及净有息债务进行诊断，避免将增长资金压力直接解释为现实现金不足。
+
+### 历史迁移分析
+
+```mermaid
+xychart-beta
+    title "Midea Group | SGR - g (2023–2025)"
+    x-axis [2023, 2024, 2025]
+    y-axis "Percentage Points" -8 --> 2
+    line [0.77, -2.27, -6.95]
+    line [0, 0, 0]
+```
+
+项目能够自动识别历史财务战略转折，并结合企业经营表现进一步分析变化原因。
+
+案例数据为项目历史验收记录，不代表实时财务状况或证券投资建议。
+
+更多案例请查看：[Examples](./examples/)
+
+---
+
+## 快速开始
+
+### 方式一：作为 AI Agent Skill 使用
+
+适用于 DeepSeek Harness 或其他支持 Agent Skills 格式、且具备相应脚本执行能力的 AI 工具。
+
+**Step 1 — 下载项目**
+
+点击仓库右上方 `Code → Download ZIP`，解压完整项目。
+
+或者使用 Git：
+
 ```bash
-# 0. 取数（二选一）
-python scripts/fetch_data.py --fetch 000333 --year 2025 --history 3 \
-        --peers auto -o input.json             # 自动取数 + 自动筛同业（需联网）
-#   同业也可手工指定：--peers 000651,600690
-python scripts/fetch_data.py --template > input.json   # 或生成空骨架手工填数
-
-python scripts/fetch_data.py input.json --validate   # 1. 校验（勾稽/单位/口径）
-python scripts/calculate.py input.json -o result.json # 2. 计算（公式/象限/降级全自动）
-python scripts/build_report.py result.json --analysis analysis.json  # 3. 出报告（分析可选）
+git clone https://github.com/Chenwenjing-ZUEL/financial-strategy-diagnostician.git
 ```
-只依赖 Python 3 标准库，无需安装任何第三方包；报告用浏览器打开即可，离线可用。
 
-## 数据从哪来
+**Step 2 — 安装 Skill**
 
-- **一键取数（已验证可用）**：`fetch_data.py --fetch 代码 --year 年 --peers auto`（或手给同业代码），
-  自动抓取东方财富公开接口的三大报表、财年末市值与 PB、分红方案、10 年期国债收益率，
-  以及腾讯月度前复权行情（β 对沪深300 回归）；每个字段写入 `source/status/note`，报告附录自动展示。
-- **手工补充**：接口取不到的字段（如受限资金、资本化利息）可手填；
-  每个字段支持 `{value, status, source, note}`，缺失就留 null，程序不会补零。
-- 取数口径（非经营资产成对剔除、有息负债构成、β 回归窗口）写在 `scripts/eastmoney_api.py` 文件头与
-  `references/financial_rules.md` 第 11 节，换公司时保持一致。
+将完整的 `financial-strategy-diagnostician` 文件夹放入对应 AI 工具的技能目录。
 
-## 输入格式速查
+DeepSeek Harness 目录示例：
 
-```json
-{
-  "meta": {"company": "贵州茅台", "code": "600519", "fiscal_year": 2025, "amount_unit": "亿元"},
-  "years":  [{"year": 2025, "raw": {"revenue": 1688.38, "revenue_prev": 1708.99, "...": "..."}}],
-  "peers":  [{"name": "同业A", "year": 2025, "raw": {"...": "..."}}],
-  "assumptions": ["..."], "sources": [{"name":"","url":"","date":"","note":""}]
-}
+```text
+your-workspace/
+└── .dsh/
+    └── skills/
+        └── financial-strategy-diagnostician/
+            ├── SKILL.md
+            ├── scripts/
+            ├── references/
+            └── assets/
 ```
-完整字段字典见 `references/financial_rules.md` 第 11 节；`examples/` 里有可直接跑的示例。
 
-## 质量保证
+其他 AI 工具请参考对应平台的 Skill 安装规范。
 
-- 计算全部由 `scripts/calculate.py` 确定性完成，AI 只负责解释与建议，**不会产生编造数字**；
-- 自带测试：`python scripts/calculate.py --selftest` 与 `python tests/run_tests.py`（16 项用例，含四象限、降级与回归用例）；
-- 缺失数据一律显示"未取得"并按 A—D 分级降级，不填零、不强行给结论；
-- 本工具为课程财务诊断用途，不构成证券买卖建议。
+**Step 3 — 开始分析**
 
-## 常见问题
+在 AI 对话中输入：
 
-| 问题 | 处理 |
-|---|---|
-| 公司是银行/保险/券商 | 不适用（模型边界），会明确拒绝 |
-| 分红公告还没出 | SGR 显示"未取得"，不默认为零 |
-| 没有 β 数据 | 用月度行情自己回归（见 rules 第 2 节），或降级只报 X 维度 |
-| 想加 5 年历史/更多同业 | 输入 JSON 里多放 years/peers 即可，图表自动适配 |
+> 帮我完成美的集团 2025 年财务战略诊断，分析近三年战略矩阵迁移，并自动筛选同业进行对标，最终生成 HTML 诊断报告。
+
+也可以使用以下指令：
+
+- 帮我分析贵州茅台的财务战略矩阵。
+- 比较格力电器与美的集团的价值创造能力。
+- 分析一家上市公司近五年的财务战略变化。
+- 判断某企业的增长资金压力与财务战略方向。
+
+### 方式二：直接运行 Python 脚本
+
+无需 AI 工具也可以完成取数、计算和基础报告生成。
+
+运行环境：Python 3。
+
+在项目根目录打开终端。
+
+#### 01. 自动获取财务数据
+
+```bash
+python scripts/fetch_data.py --fetch 000333 --year 2025 --history 3 --peers auto -o input.json
+```
+
+也可以手动指定可比企业：
+
+```bash
+python scripts/fetch_data.py --fetch 000333 --year 2025 --history 3 --peers 000651,600690 -o input.json
+```
+
+#### 02. 校验数据
+
+```bash
+python scripts/fetch_data.py input.json --validate
+```
+
+#### 03. 计算财务指标
+
+```bash
+python scripts/calculate.py input.json -o result.json
+```
+
+#### 04. 生成 HTML 报告
+
+```bash
+python scripts/build_report.py result.json
+```
+
+如已有独立的 AI 分析文件，可使用：
+
+```bash
+python scripts/build_report.py result.json --analysis analysis.json
+```
+
+使用浏览器打开生成的 HTML 文件，即可查看完整诊断报告。
+
+#### 离线测试
+
+如果没有联网环境，可以使用项目自带的示例：
+
+```bash
+python scripts/build_report.py examples/result_demo_rich.json
+```
+
+也可以生成空白数据模板，手动填入财报数据：
+
+```bash
+python scripts/fetch_data.py --template > input.json
+```
+
+---
+
+## 数据来源与质量控制
+
+| 数据类型 | 来源 |
+| :--- | :--- |
+| 财务报表 | 东方财富公开数据接口 |
+| 财年末市值与 PB | 东方财富公开数据接口 |
+| 分红方案 | 上市公司公开分红数据 |
+| 无风险利率 | 财年末 10 年期国债收益率 |
+| 历史行情与 Beta | 腾讯月度前复权行情 |
+| 人工补充数据 | 上市公司年报及正式公告 |
+
+项目采用以下数据处理原则：
+
+- 以年报和正式公告为最终核实依据。
+- 保存字段来源、数据状态与计算口径。
+- 不使用当前行情回填历史数据。
+- 缺失数据保留为空，不默认填零。
+- 对估算数据与简化口径进行明确标记。
+- 取数结果设置 6 小时本地缓存。
+- 接口异常时支持人工填数与降级分析。
+
+### 数据质量分级
+
+系统根据数据完整性、计算条件及校验结果自动评定 A—D 级数据质量。
+
+当核心指标缺失或模型适用条件不满足时，系统保留可计算的部分，并披露限制，而非强制生成完整象限结论。
+
+---
+
+## 项目目录
+
+```text
+financial-strategy-diagnostician/
+│
+├── assets/                    # HTML 模板与视觉资源
+├── docs/                      # 操作手册与版本验收文档
+├── examples/                  # 示例数据与企业分析案例
+├── references/
+│   └── financial_rules.md     # 财务分析规则手册
+├── scripts/
+│   ├── eastmoney_api.py       # 公开财务数据采集
+│   ├── fetch_data.py          # 数据标准化与校验
+│   ├── calculate.py           # 确定性财务计算引擎
+│   └── build_report.py        # HTML 报告生成引擎
+├── tests/
+│   ├── fixtures.json          # 测试数据
+│   └── run_tests.py           # 自动化测试
+├── SKILL.md                   # Agent Skill 核心指令
+├── README.md                  # 项目说明
+├── .gitignore
+└── LICENSE
+```
+
+---
+
+## 质量保障
+
+### 自动化测试
+
+```bash
+python scripts/calculate.py --selftest
+python tests/run_tests.py
+```
+
+根据 V4.4 版本验收记录：
+
+| 验收项目 | 记录结果 |
+| :--- | :--- |
+| 财务公式复算 | 13 项一致 |
+| 自动化测试 | 16 项，0 失败 |
+| 四象限与边界判定 | 已验证 |
+| 缺失数据与异常降级 | 已验证 |
+| 真实企业全流程回归 | 美的集团案例 |
+| HTML 报告结构 | 10 个区块 |
+
+上述结果为 V4.4 开发验收记录，不代表持续集成的实时测试状态。
+
+### 当前限制
+
+- 部分财务字段尚未实现年报页码级溯源。
+- WACC 与 Beta 涉及估算口径，应结合具体企业情况复核。
+- 自动取数能力依赖外部公开数据接口的可用性。
+- 同业筛选受到行业分类体系及有效样本数量影响。
+- 企业配图尚未接入，移动端仍需更多真机验证。
+- 暂不支持银行、保险、证券等金融企业。
+- 暂不包含情景模拟、敏感性分析及三表预测功能。
+
+---
+
+## 版本记录
+
+### V4.4.0
+
+- 支持公开财务数据一键获取。
+- 新增可比企业自动筛选。
+- 完善字段级数据来源与质量记录。
+- 新增数据缓存及异常重试机制。
+- 增加历史迁移关键转折识别。
+- 完善营收 CAGR、营运资金及净有息债务分析。
+- 统一财务战略矩阵计算口径。
+- 完善自动化测试及真实企业回归验证。
+
+详细技术文档：[Docs](./docs/)
+
+---
+
+## 开源协议
+
+本项目采用 [MIT License](./LICENSE)。
+
+欢迎通过 Issues 提出问题、功能建议或财务计算口径方面的改进意见，也欢迎通过 Pull Requests 参与项目完善。
+
+第三方数据及相关资源仍受其原有使用条款约束。
+
+## 免责声明
+
+本项目面向财务分析教学、学术研究与辅助财务战略诊断。
+
+分析结果依赖数据来源、模型假设及估算口径，不构成证券投资建议、审计意见或专业财务咨询意见。
+
+---
+
+<div align="center">
+
+### Financial Strategy Diagnostician
+
+**Accounting × Artificial Intelligence × Financial Technology**
+
+以数据理解企业，以模型辅助决策。
+
+如果这个项目对你有帮助，欢迎点亮 Star。
+
+[GitHub Repository](https://github.com/Chenwenjing-ZUEL/financial-strategy-diagnostician)
+
+</div>
