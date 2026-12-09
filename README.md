@@ -1,4 +1,4 @@
-<div align="center">
+<img width="605" height="484" alt="image" src="https://github.com/user-attachments/assets/205d75db-414d-43fb-a7e2-97687693fd0b" /><div align="center">
 
 # Financial Strategy Diagnostician
 
@@ -13,6 +13,8 @@
 ![License](https://img.shields.io/badge/License-MIT-A98B56?style=flat-square)
 ![Agent Skills](https://img.shields.io/badge/Agent-Skills-14283B?style=flat-square)
 ![Market](https://img.shields.io/badge/Market-A--Share-C0392B?style=flat-square)
+
+[![Live Demo](https://img.shields.io/badge/Live_Demo-在线体验-176F72?style=for-the-badge&logo=github)](https://chenwenjing-zuel.github.io/financial-strategy-diagnostician/examples/eoptolink_2025_report.html)
 
 [项目介绍](#项目介绍) · [核心功能](#核心功能) · [技术架构](#技术架构) · [快速开始](#快速开始) · [真实案例](#真实案例) · [质量保障](#质量保障)
 
